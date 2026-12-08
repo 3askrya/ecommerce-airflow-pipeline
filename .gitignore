@@ -1,0 +1,12 @@
+.env
+.env.bak*
+*.bak
+*.stub
+__pycache__/
+logs/*
+!logs/.gitkeep
+data/raw/
+data/warehouse/
+data/rejected/
+output/pipeline/run_*
+data/database.log

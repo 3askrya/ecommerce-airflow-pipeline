@@ -1,0 +1,526 @@
+customer_id,first_name,last_name,email,phone,gender,birth_date,city,governorate,address_line,postal_code,country,signup_date,last_login_date,customer_segment,loyalty_points,acquisition_channel,preferred_language,preferred_payment,newsletter_subscribed,email_verified,device_type
+C0028,HANA,Farouk,hana.farouk28@example.com,,female,2002-09-08,Hurghada,Red Sea,177 El Haram St,93863,Egypt,27/04/2025,2025-12-31,Regular,46,organic,ar,credit_card,no,yes,desktop
+C0437,Nour,Farouk,nour.farouk437@example.com,01565329194,female,1994-07-17,,Damietta,186 El Tahrir St,41353,Egypt,2024-03-26,15/12/2024,Premium,1308,google_ads,en,credit_card,yes,yes,mobile
+C0272,Ahmed,Hegazy,ahmed.hegazy272@example.com,01508602090,male,1961-10-26,Mansoura,Dakahlia,156 El Horreya St,13782,Egypt,2023-02-11,02-16-2024,Regular,381,organic,ar,vodafone_cash,yes,yes,tablet
+C0181,Shaimaa,Adel,shaimaa.adel181@example.com,01169519571,female,,Cairo,Cairo,175 Corniche St,34533,Egypt,2024-06-11,2024-12-29,Regular,162,organic,ar,credit_card,no,yes,mobile
+C0300,Ahmed,Abdelrahman,ahmed.abdelrahman300@example.com,01063442570,male,15/11/1977,,Luxor,9 Salah Salem St,15501,Egypt,2025-02-13,12-31-2025,Regular,277,tiktok,ar,paypal,yes,yes,mobile
+C0240,Dina,Sabry,dina.sabry240@example.com,01121605472,female,1975-06-27,,Alexandria,63 El Nasr St,27562,Egypt,2025-02-03,2025-03-09,Regular,260,google_ads,ar,vodafone_cash,yes,yes,mobile
+C0480,Youssef,Helmy,youssef.helmy480@example.com,01153272183,male,1981-05-26,Cairo,Cairo,149 Corniche St,53493,Egypt,21/06/2022,2024-05-22,Regular,304,facebook,ar,vodafone_cash,yes,yes,mobile
+C0082,Ramy,Nasser,ramy.nasser82@example.com,01123531842,male,1980-10-12,Mansoura,Dakahlia,67 El Thawra St,83798,Egypt,2022-04-28,2024-05-05,VIP,8768,organic,ar,vodafone_cash,no,yes,mobile
+C0248,Hany,Ezzat,hany.ezzat248@example.com,01145666798,male,1996-05-27,Alexandria,Alexandria,119 Port Said St,23947,Egypt,2022-08-14,2022-11-02,Regular,125,tiktok,ar,credit_card,no,yes,desktop
+C0137,Laila,Fathy,laila.fathy137@example.com,01015165647,female,1975-02-06,Aswan,Aswan,8 El Horreya St,40079,Egypt,2023-11-26,2025-05-01,Regular,412,tiktok,ar,credit_card,yes,yes,mobile
+C0017,Mona,Sabry,mona.sabry17@example.com,01142401781,female,1991-02-20,Giza,Giza,165 Mostafa El Nahas St,48830,Egypt,2023-06-13,2024-10-04,VIP,6442,organic,ar,cash_on_delivery,no,yes,desktop
+C0271,Amr,Aziz,amr.aziz271@example.com,01291693084,male,1989-09-24,Giza,Giza,12 El Gomhoria St,44227,Egypt,2023-02-13,2023-07-11,Regular,147,facebook,ar,vodafone_cash,yes,yes,mobile
+C0011,Sara,Hegazy,sara.hegazy11@example.com,01143677554,female,,Cairo,Cairo,117 Ramses St,39242,Egypt,2023-09-26,2024-08-23,Regular,149,instagram,en,credit_card,no,no,mobile
+C0311,Salma,Ibrahim,salma.ibrahim311@example.com,01195882971,female,1983-02-09,Cairo,Cairo,79 El Thawra St,34103,Egypt,2022-12-25,03-31-2024,VIP,7501,organic,ar,cash_on_delivery,yes,no,desktop
+C0392,Hassan,Adel,hassan.adel392@example.com,01164002275,male,1985-08-02,Damietta,Damietta,54 El Haram St,33776,Egypt,2022-09-03,2023-12-17,Regular,285,google_ads,ar,credit_card,no,yes,desktop
+C0167,Walid,Zaki,walid.zaki167@example.com,01153134595,male,1970-10-31,Ismailia,Ismailia,89 El Thawra St,40094,Egypt,2023-02-08,2024-12-13,Regular,153,google_ads,en,fawry,no,yes,mobile
+C0058,Mostafa,Sabry,mostafa.sabry58@example.com,01219252437,male,1998-12-22,Alexandria,Alexandria,36 El Thawra St,75152,Egypt,2024-07-31,2024-12-10,Regular,430,google_ads,ar,credit_card,yes,yes,desktop
+C0038,Nada,Mahmoud,,01106468058,female,1982-06-09,Cairo,Cairo,183 El Tahrir St,41639,Egypt,02-21-2022,2022-07-09,Regular,361,organic,ar,fawry,no,yes,tablet
+C0062,Aya,Ibrahim,aya.ibrahim62@example.com,01531582777,female,21/02/1976,Giza,Giza,191 Corniche St,99596,Egypt,2023-12-18,2024-09-20,Regular,210,facebook,ar,credit_card,yes,yes,mobile
+C0169,Sherif,Lotfy,sherif.lotfy169@example.com,01513290235,male,1963-06-14,Giza,Giza,81 El Horreya St,65960,Egypt,2025-04-09,2025-12-31,Regular,368,facebook,ar,cash_on_delivery,no,yes,mobile
+C0190,Walid,Badawi,walid.badawi190@example.com,01104714126,male,2004-03-12,Mansoura,Dakahlia,60 Ramses St,51604,Egypt,18/01/2024,2025-12-31,Regular,361,google_ads,ar,paypal,yes,yes,desktop
+C0420,Mona,Aziz,mona.aziz420@example.com,01082643732,female,1977-01-08,Mansoura,Dakahlia,13 Port Said St,37797,Egypt,2023-06-19,02-29-2024,Regular,263,instagram,ar,credit_card,yes,yes,desktop
+C0442,Walid,Soliman,walid.soliman442@example.com,01171028574,male,2002-02-24,Zagazig,Sharqia,126 Abbas El Akkad St,44699,Egypt,2022-01-02,2022-01-24,Regular,223,referral,ar,fawry,yes,yes,mobile
+C0074,Khaled,Ibrahim,khaled.ibrahim74@example.com,01258421364,male,08-13-1977,Suez,Suez,157 El Haram St,89129,Egypt,2023-03-13,2025-02-13,Regular,444,organic,ar,cash_on_delivery,yes,yes,mobile
+C0231,SAMEH,Adel,sameh.adel231@example.com,01189273922,male,2003-03-31,Giza,Giza,86 Mostafa El Nahas St,62169,Egypt,2024-03-18,2025-12-31,Premium,770,referral,en,cash_on_delivery,no,yes,mobile
+C0242,Heba,morsi,heba.morsi242@example.com,01055010630,female,1964-05-10,Cairo,Cairo,29 El Gomhoria St,67339,Egypt,2024-04-26,2024-10-30,Regular,231,organic,ar,cash_on_delivery,yes,no,desktop
+C0387,Mahmoud,Ibrahim,mahmoud.ibrahim387@example.com,01153219144,male,12-24-2001,,Alexandria,1 Ramses St,43765,Egypt,2025-04-30,2025-12-31,Regular,345,organic,ar,cash_on_delivery,yes,no,mobile
+C0015,Yasmin,Younis,yasmin.younis15@example.com,01290204530,female,08-26-1964,Giza,Giza,,77422,Egypt,2024-04-06,20/06/2025,Regular,455,organic,ar,credit_card,no,yes,mobile
+C0103,Hana,Morsi,hana.morsi103@example.com,01168502299,female,02-14-1995,Fayoum,Fayoum,15 El Thawra St,81994,Egypt,2022-08-08,2022-08-20,Regular,156,referral,ar,cash_on_delivery,yes,yes,mobile
+C0187,Mostafa,Soliman,mostafa.soliman187@example.com,01102206084,male,1970-12-31,Alexandria,Alexandria,142 Ramses St,67893,Egypt,25/01/2023,12-13-2024,Regular,474,instagram,en,credit_card,yes,yes,desktop
+C0081,Shaimaa,Said,shaimaa.said81@example.com,01517912384,female,1977-04-07,Alexandria,Alexandria,148 El Tahrir St,78271,Egypt,2024-11-21,21/12/2025,Regular,97,organic,en,fawry,yes,yes,mobile
+C0165,Hany,fawzy,HANY.FAWZY165@EXAMPLE.COM,,male,1969-09-01,Giza,Giza,57 Port Said St,84066,Egypt,2025-05-02,25/08/2025,Regular,156,referral,ar,instapay,yes,yes,mobile
+C0262,Mostafa,Helmy,,+201158442415,male,1979-05-26,Cairo,Cairo,44 El Gomhoria St,38039,Egypt,2025-06-29,2025-12-31,Regular,423,organic,ar,vodafone_cash,no,yes,mobile
+C0389,Doaa,Hassan,doaa.hassan389@example.com,01040344897,female,1966-09-05,Cairo,Cairo,,90293,Egypt,2025-05-04,2025-12-31,Premium,1492,tiktok,ar,credit_card,no,yes,desktop
+C0202,Esraa,Samir,esraa.samir202@example.com,01568381239,female,1995-10-06,Giza,Giza,182 Ramses St,99536,Egypt,2022-01-10,2024-04-10,Regular,28,facebook,ar,cash_on_delivery,yes,no,mobile
+C0382,Shaimaa,Nasser,,01090704440,female,20/08/1970,Tanta,Gharbia,26 Ramses St,72346,Egypt,2023-07-27,2025-07-04,Premium,2397,referral,ar,cash_on_delivery,yes,yes,tablet
+C0454,Ahmed,Soliman,ahmed.soliman454@example.com,+201293412925,male,1979-08-26,Cairo,Cairo,42 Port Said St,78011,Egypt,2023-08-23,2024-07-01,Regular,71,organic,ar,paypal,yes,no,tablet
+C0403,  Walid ,salem,walid.salem403@example.com,01160528518,male,1998-11-01,Cairo,Cairo,8 El Nasr St,31506,Egypt,2024-08-09,28/12/2024,Premium,1846,organic,ar,cash_on_delivery,no,yes,desktop
+C0302,Nada,Ezzat,nada.ezzat302@example.com,01035236165,female,,Giza,Giza,136 Mostafa El Nahas St,84991,Egypt,2022-07-03,2023-02-27,Regular,298,facebook,ar,paypal,no,yes,mobile
+C0472,Hana,Soliman,hana.soliman472@example.com,01038955020,female,15/04/1962,Cairo,Cairo,182 El Thawra St,42956,Egypt,2022-05-07,2024-03-08,Regular,191,google_ads,ar,fawry,yes,yes,mobile
+C0127,Omar,Mansour,omar.mansour127@example.com,,male,2004-01-19,Ismailia,Ismailia,57 El Haram St,55705,Egypt,2023-01-28,02-15-2025,Regular,1,organic,ar,cash_on_delivery,no,yes,mobile
+C0130,Dina,Mansour,dina.mansour130@example.com,08472946552,female,25/09/1961,Zagazig,Ismailia,69 El Thawra St,57125,Egypt,13/02/2023,25/01/2025,Regular,176,organic,ar,cash_on_delivery,no,yes,desktop
+C0138,Mohamed,Gamal,mohamed.gamal138@example.com,01264021022,male,1993-06-15,Luxor,Luxor,81 Salah Salem St,41565,Egypt,30/01/2022,2023-04-04,Regular,248,organic,ar,credit_card,no,yes,mobile
+C0418,Youssef,Badawi,youssef.badawi418@example.com,01059149361,male,2002-07-22,Cairo,Cairo,39 El Nasr St,70124,Egypt,2022-11-28,2025-01-23,Regular,136,organic,ar,vodafone_cash,yes,no,mobile
+C0125,Reem,Samir,reem.samir125@example.com,01022887352,female,2001-06-16,Hurghada,Red Sea,194 Port Said St,67970,Egypt,2024-08-09,2025-09-09,Premium,730,organic,ar,cash_on_delivery,yes,no,mobile
+C0491,Shaimaa,Mansour,shaimaa.mansour491@example.com,01584821979,female,1980-07-09,Tanta,Gharbia,71 Ramses St,18232,Egypt,2023-03-13,2023-06-18,Regular,324,organic,ar,instapay,no,yes,desktop
+C0322,Youssef,Aziz,youssef.aziz322@example.com,01555100648,male,1997-05-08,Tanta,Gharbia,54 El Gomhoria St,96504,Egypt,2022-02-14,2022-07-09,Regular,340,facebook,en,credit_card,no,yes,mobile
+C0104,  Ahmed ,Farouk,ahmed.farouk104@example.com,01048263224,male,1985-04-27,Port Said,Port Said,123 El Nasr St,64471,Egypt,2022-06-15,2023-07-14,Premium,1498,referral,ar,credit_card,no,yes,tablet
+C0252,Fady,farouk,,01008608054,male,19/08/1963,Giza,Giza,136 Port Said St,53000,Egypt,2023-12-06,2025-10-08,Regular,74,organic,ar,cash_on_delivery,yes,yes,mobile
+C0113,Nour,Badawi,nour.badawi113@example.com,01140047802,,1968-03-01,Hurghada,Red Sea,8 Mostafa El Nahas St,89098,Egypt,2025-03-12,2025-05-04,VIP,7299,organic,ar,paypal,no,no,mobile
+C0439,Omar,Abdelrahman,omar.abdelrahman439@example.com,01027619064,male,2000-08-14,Assiut,Assiut,134 El Thawra St,64568,Egypt,13/12/2024,31/12/2025,Regular,147,referral,ar,credit_card,yes,no,mobile
+C0483,Tarek,Helmy,tarek.helmy483@example.com,01505954653,male,1996-01-18,Port Said,Port Said,183 El Nasr St,53403,Egypt,08-19-2022,2024-08-03,Regular,93,referral,ar,cash_on_delivery,no,yes,mobile
+C0327,Karim,Kamel,karim.kamel327@example.com,01032178757,male,1976-04-15,Tanta,Gharbia,119 El Tahrir St,59696,Egypt,2023-03-13,2023-08-04,VIP,3642,referral,ar,instapay,no,yes,desktop
+C0396,REEM,Samir,reem.samir396@example.com,01015020667,female,1984-03-04,Assiut,Assiut,71 Mostafa El Nahas St,70067,Egypt,2024-04-17,31/12/2025,VIP,8487,instagram,ar,vodafone_cash,no,yes,mobile
+C0365,Youssef,Nasser,YOUSSEF.NASSER365@EXAMPLE.COM,01580544103,male,1963-11-27,Cairo,Cairo,162 Mostafa El Nahas St,86867,Egypt,2024-08-27,19/01/2025,Regular,439,referral,ar,credit_card,no,yes,mobile
+C0499,  Shaimaa ,Younis,shaimaa.younis499@example.com,01113929486,female,1979-07-29,Hurghada,Red Sea,111 El Nasr St,42163,Egypt,2022-02-11,2022-06-01,Regular,339,facebook,en,paypal,yes,yes,tablet
+C0398,Hassan,Ibrahim,,01081810844,male,1988-03-02,,Cairo,107 Mostafa El Nahas St,43153,Egypt,2023-01-04,2025-05-17,VIP,9682,organic,ar,cash_on_delivery,yes,yes,mobile
+C0234,Mariam,Badawi,mariam.badawi234@example.com,01086344998,female,1969-08-23,Alexandria,Alexandria,86 El Gomhoria St,84362,Egypt,2022-06-26,2022-06-29,Regular,131,organic,en,cash_on_delivery,yes,yes,mobile
+C0211,TAREK,Kamel,tarek.kamel211@example.com,01041775841,male,1962-12-21,Hurghada,Red Sea,59 El Gomhoria St,66075,Egypt,2024-06-12,2025-12-31,Regular,142,organic,ar,cash_on_delivery,yes,yes,desktop
+C0305,Sara,Morsi,sara.morsi305@example.com,01151369982,female,1967-09-30,Cairo,Cairo,125 El Horreya St,73259,Egypt,14/03/2025,28/06/2025,Regular,345,instagram,en,cash_on_delivery,yes,yes,desktop
+C0162,Salma,Morsi,salma.morsi162@example.com,01089967304,female,14/11/1994,Assiut,Assiut,153 El Horreya St,70383,Egypt,2022-11-08,16/01/2025,Regular,290,google_ads,en,cash_on_delivery,no,yes,mobile
+C0130,Dina,Mansour,dina.mansour130@example.com,01185232626,female,25/09/1961,Ismailia,Ismailia,69 El Thawra St,57125,Egypt,13/02/2023,25/01/2025,Regular,176,organic,ar,cash_on_delivery,no,yes,desktop
+C0486,Karim,Aziz,karim.aziz486@example.com,,male,1989-03-02,Fayoum,Fayoum,48 Abbas El Akkad St,96703,Egypt,2023-04-06,30/04/2023,Premium,849,referral,ar,fawry,yes,yes,desktop
+C0471,Aya,Gamal,aya.gamal471@example.com,,female,1987-07-03,Giza,Giza,52 El Gomhoria St,71085,Egypt,2025-02-12,2025-08-31,Regular,427,facebook,en,credit_card,no,yes,desktop
+C0367,Sameh,Tawfik,sameh.tawfik367@example.com,,male,1974-03-08,Assiut,Assiut,64 El Horreya St,63754,Egypt,2023-03-07,2024-09-15,Regular,234,facebook,ar,credit_card,yes,yes,mobile
+C0112,Farah,Abdelrahman,farah.abdelrahman112@example.com,01127942250,female,2001-09-26,Aswan,Aswan,126 Mostafa El Nahas St,75420,Egypt,2024-05-10,31/12/2025,VIP,4335,facebook,ar,cash_on_delivery,no,yes,desktop
+C0088,Walid,Said,walid.said88@example.com,01139246221,male,1974-06-07,Giza,Giza,133 Port Said St,20276,Egypt,2024-04-25,2024-09-30,Regular,153,organic,en,credit_card,no,yes,mobile
+C0371,Sherif,Abdelrahman,,01513491362,male,09-19-1972,Port Said,Port Said,53 Abbas El Akkad St,30535,Egypt,02-26-2022,2024-08-02,Regular,95,referral,ar,cash_on_delivery,yes,yes,mobile
+C0339,Ali,Hassan,ali.hassan339@example.com,01569363673,male,1969-09-12,Alexandria,Alexandria,9 El Horreya St,31822,Egypt,25/02/2022,2024-04-07,Premium,1278,organic,en,credit_card,no,yes,mobile
+C0154,Amr,Tawfik,amr.tawfik154@example.com,01186032953,male,1976-10-14,Giza,Giza,120 El Thawra St,71804,Egypt,2023-11-26,2025-11-08,Regular,104,organic,ar,cash_on_delivery,yes,no,mobile
+C0359,Omar,Kamel,omar.kamel359@example.com,01037377933,male,1992-08-07,Giza,Giza,30 Corniche St,32483,Egypt,2024-03-09,2024-08-24,Regular,131,google_ads,ar,credit_card,no,no,mobile
+C0496,Hany,Samir,hany.samir496@example.com,01598092434,male,1988-05-25,Alexandria,Alexandria,61 El Thawra St,83432,Egypt,2022-09-20,2024-01-11,Regular,105,organic,en,fawry,yes,yes,tablet
+C0270,Heba,Ragab,heba.ragab270@example.com,01230073829,female,2003-02-21,Tanta,Gharbia,48 El Tahrir St,54324,Egypt,31/05/2025,2025-12-31,Regular,23,organic,ar,cash_on_delivery,no,yes,mobile
+C0344,Mona,Ibrahim,mona.ibrahim344@example.com,01276985166,female,24/09/1981,Alexandria,Alexandria,98 Mostafa El Nahas St,10840,Egypt,2024-07-30,2025-12-31,Regular,98,facebook,ar,credit_card,no,yes,mobile
+C0261,Farah,Nabil,FARAH.NABIL261@EXAMPLE.COM,01010201075,female,1966-01-07,Luxor,Luxor,41 Salah Salem St,28423,Egypt,31/01/2022,26/02/2023,Regular,483,referral,ar,vodafone_cash,yes,yes,mobile
+C0171,Youssef,Younis,,01265752570,male,1995-08-20,Cairo,Cairo,56 El Gomhoria St,30810,Egypt,2022-01-27,16/08/2023,Regular,47,tiktok,ar,cash_on_delivery,no,no,mobile
+C0041,Mostafa,Adel,mostafa.adel41@example.com,01176915550,male,14/01/1973,Hurghada,Red Sea,95 Port Said St,83375,Egypt,2023-01-05,2023-12-26,Premium,1202,facebook,en,paypal,no,yes,mobile
+C0052,Hassan,Ragab,hassan.ragab52@example.com,01019672919,male,06-13-1974,Cairo,Cairo,151 Mostafa El Nahas St,13379,Egypt,2023-01-21,27/06/2023,Regular,18,google_ads,ar,credit_card,no,yes,mobile
+C0394,HEBA,Hegazy,heba.hegazy394@example.com,01246379424,female,01-22-2001,Cairo,Cairo,165 El Tahrir St,15135,Egypt,2022-10-09,2023-03-27,Premium,2139,organic,ar,fawry,yes,yes,mobile
+C0102,Hassan,Badawi,hassan.badawi102@example.com,01573805184,male,1969-08-27,Suez,Suez,111 El Haram St,47253,Egypt,2024-05-02,27/08/2024,Premium,1586,organic,ar,credit_card,no,yes,mobile
+C0044,Adel,Nabil,adel.nabil44@example.com,01226143135,male,02-17-1977,Hurghada,Red Sea,175 Salah Salem St,88825,Egypt,2024-08-14,2025-12-03,Regular,306,tiktok,ar,credit_card,no,yes,tablet
+C0059,Aya,Badawi,aya.badawi59@example.com,01208955617,female,05-25-1961,Mansoura,Dakahlia,113 Mostafa El Nahas St,88423,Egypt,2023-05-19,2024-05-03,Regular,375,instagram,en,cash_on_delivery,no,yes,mobile
+C0305,Sara,Morsi,sara.morsi305@example.com,01151369982,female,1967-09-30,Cairo,Cairo,125 El Horreya St,73259,Egypt,14/03/2025,28/06/2025,Regular,345,instagram,en,cash_on_delivery,yes,yes,desktop
+C0122,Salma,Shaker,salma.shaker122@example.com,,female,08-29-1977,Alexandria,Alexandria,85 El Thawra St,56237,Egypt,30/04/2025,2025-12-31,Regular,497,facebook,ar,credit_card,no,yes,mobile
+C0408,KHALED,Nabil,khaled.nabil408@example.com,01233835195,,,Cairo,Cairo,35 Abbas El Akkad St,14102,Egypt,2024-06-25,2025-12-31,Regular,395,organic,en,cash_on_delivery,no,yes,desktop
+C0447,WALID,Hegazy,walid.hegazy447@example.com,01136213871,male,1986-07-01,Luxor,Luxor,157 El Horreya St,52810,Egypt,2024-09-14,06-29-2025,Regular,184,instagram,ar,paypal,no,yes,mobile
+C0067,Esraa,Salem,esraa.salem67@example.com,01149879681,female,1996-01-11,Suez,Suez,36 Mostafa El Nahas St,21731,Egypt,07-14-2024,2025-12-31,Premium,1553,facebook,ar,fawry,yes,yes,desktop
+C0434,KHALED,Aziz,khaled.aziz434@example.com,01163712313,male,25/07/1979,Suez,Suez,159 Abbas El Akkad St,79550,Egypt,2023-02-06,2023-12-06,Regular,413,referral,ar,credit_card,yes,yes,tablet
+C0474,Sameh,Shaker,sameh.shaker474@example.com,01553792338,male,2004-02-29,Fayoum,Fayoum,176 Port Said St,13845,Egypt,2022-09-22,2024-11-27,Regular,386,google_ads,en,cash_on_delivery,yes,yes,mobile
+C0249,Farah,Ezzat,farah.ezzat249@example.com,+201014455742,female,1978-09-02,Suez,Suez,14 El Thawra St,16907,Egypt,18/07/2022,21/11/2022,Premium,2301,google_ads,ar,fawry,yes,yes,desktop
+C0135,Farah,Nabil,farah.nabil135@example.com,+201219519366,female,1963-09-30,Cairo,Cairo,16 Mostafa El Nahas St,47695,Egypt,2023-07-16,2025-04-15,Regular,50,facebook,en,cash_on_delivery,yes,yes,mobile
+C0191,Rania,Hegazy,rania.hegazy191@example.com,01522911950,female,1992-10-27,Giza,Giza,75 Salah Salem St,19485,Egypt,2023-04-08,2023-04-10,Regular,0,referral,ar,cash_on_delivery,yes,yes,mobile
+C0494,Laila,Soliman,laila.soliman494@example.com,01180414474,female,1998-07-12,Cairo,Cairo,192 Salah Salem St,62260,Egypt,02-18-2024,2025-12-18,Regular,276,organic,ar,credit_card,no,no,mobile
+C0343,Laila,Lotfy,laila.lotfy343@example.com,01254652269,female,05-22-1994,Mansoura,Dakahlia,,73190,Egypt,2023-11-28,2024-02-25,Regular,49,referral,ar,vodafone_cash,yes,yes,mobile
+C0016,Farah,Mahmoud,farah.mahmoud16@example.com,01019895576,female,1996-11-21,Cairo,Cairo,85 Corniche St,54388,Egypt,2023-02-12,2024-03-31,Regular,396,organic,ar,instapay,yes,yes,mobile
+C0128,Mariam,Ragab,mariam.ragab128@example.com,01509211943,female,1960-03-16,Cairo,Cairo,128 Salah Salem St,74487,Egypt,2024-03-09,31/12/2025,Regular,90,organic,ar,cash_on_delivery,no,yes,desktop
+C0385,Mohamed,Tawfik,mohamed.tawfik385@example.com,01013773116,male,1975-12-28,,Cairo,32 Salah Salem St,81907,Egypt,2022-08-23,2024-08-10,Regular,3,organic,en,credit_card,yes,yes,mobile
+C0205,Sameh,Mahmoud,sameh.mahmoud205@example.com,01062768981,male,1963-02-06,Giza,Giza,106 El Haram St,19011,Egypt,2023-08-03,2024-04-28,Premium,1544,organic,ar,paypal,yes,yes,mobile
+C0404,Amira,Sabry,amira.sabry404@example.com,01522978691,female,10-19-1987,Alexandria,Alexandria,115 El Tahrir St,51016,Egypt,2023-12-04,31/12/2025,Premium,1565,google_ads,ar,cash_on_delivery,no,yes,mobile
+C0068,Adel,fathy,adel.fathy68@example.com,01005875568,male,1988-06-28,Cairo,Cairo,76 Corniche St,87944,Egypt,2025-03-03,2025-12-31,Regular,351,organic,ar,instapay,no,yes,mobile
+C0108,Salma,Zaki,salma.zaki108@example.com,01522800701,female,1971-08-01,Cairo,Cairo,67 Salah Salem St,60791,Egypt,26/06/2022,05-24-2023,Regular,243,organic,ar,cash_on_delivery,yes,yes,desktop
+C0158,NOUR,Samir,nour.samir158@example.com,01210843759,female,1972-03-01,Giza,Giza,88 Mostafa El Nahas St,57284,Egypt,2024-03-17,12-31-2025,Regular,286,organic,en,instapay,no,yes,mobile
+C0203,Fady,Nabil,fady.nabil203@example.com,01013484977,male,12-14-1969,Cairo,Cairo,83 Corniche St,86220,Egypt,19/02/2022,2024-01-12,Premium,2173,google_ads,en,credit_card,no,yes,mobile
+C0156,Salma,Zaki,salma.zaki156@example.com,01213821181,female,1985-06-05,Giza,Giza,184 El Horreya St,32335,Egypt,2023-09-18,2025-10-20,Regular,99,organic,ar,fawry,no,no,mobile
+C0360,Aya,Tawfik,aya.tawfik360@example.com,01202244877,female,1980-01-27,Alexandria,Alexandria,120 Corniche St,14134,Egypt,2022-09-23,2024-01-10,Regular,378,facebook,ar,paypal,no,yes,mobile
+C0212,Yasmin,Zaki,yasmin.zaki212@example.com,01212232516,female,1961-01-28,Aswan,Aswan,185 Ramses St,83869,Egypt,2024-09-15,2025-05-21,Regular,397,instagram,en,fawry,no,no,mobile
+C0490,Laila,Badawi,LAILA.BADAWI490@EXAMPLE.COM,01090391070,female,,Ismailia,Ismailia,172 El Horreya St,61475,Egypt,2023-04-02,2024-12-31,Regular,441,tiktok,ar,credit_card,no,yes,mobile
+C0117,Mohamed,fathy,mohamed.fathy117@example.com,01588883748,male,2004-08-27,Port Said,Port Said,192 Corniche St,43062,Egypt,2025-05-10,2025-12-31,VIP,8479,facebook,ar,cash_on_delivery,yes,yes,mobile
+C0378,Aya,Morsi,aya.morsi378@example.com,01040993585,female,2002-02-16,Giza,Giza,188 Abbas El Akkad St,69003,Egypt,06-25-2022,2023-12-01,Regular,218,referral,ar,instapay,no,yes,desktop
+C0186,Ramy,Tawfik,ramy.tawfik186@example.com,01589547083,male,1981-09-05,Giza,Giza,173 Port Said St,34365,Egypt,2023-01-05,2025-05-08,Regular,363,instagram,ar,cash_on_delivery,no,no,mobile
+C0255,Salma,Helmy,salma.helmy255@example.com,01134485707,female,2004-07-31,Aswan,Aswan,147 Port Said St,49573,Egypt,2023-01-12,2023-08-12,Regular,105,referral,ar,cash_on_delivery,yes,yes,mobile
+C0289,Sara,Helmy,sara.helmy289@example.com,01150527495,female,18/03/1960,Ismailia,Ismailia,24 El Haram St,57645,Egypt,2025-04-09,2025-09-12,Regular,153,facebook,en,cash_on_delivery,yes,yes,mobile
+C0133,Omar,Abdelrahman,omar.abdelrahman133@example.com,01587196048,male,2001-02-07,Cairo,Cairo,108 Port Said St,32383,Egypt,25/10/2023,2025-09-08,Regular,137,instagram,en,credit_card,no,yes,mobile
+C0361,Nada,Hegazy,nada.hegazy361@example.com,,,1968-09-17,Port Said,Port Said,5 Mostafa El Nahas St,20263,Egypt,2024-04-07,31/12/2025,Regular,29,facebook,ar,cash_on_delivery,no,yes,mobile
+C0334,Nada,Farouk,nada.farouk334@example.com,01098796657,female,21/07/1984,Aswan,Aswan,7 El Haram St,81813,Egypt,2024-11-16,2025-12-31,Regular,118,facebook,en,paypal,no,yes,mobile
+C0131,Nour,Morsi,nour.morsi131@example.com,01069394668,female,2002-02-08,Fayoum,Fayoum,27 Abbas El Akkad St,64356,Egypt,2024-07-05,23/05/2025,Regular,73,organic,ar,cash_on_delivery,yes,yes,mobile
+C0245,Dina,Badawi,,01576819542,female,1968-12-10,Alexandria,Alexandria,164 Ramses St,61899,Egypt,2024-06-26,2025-12-31,Regular,348,organic,ar,cash_on_delivery,no,no,mobile
+C0488,SARA,Ezzat,sara.ezzat488@example.com,01177259261,female,1995-03-06,Cairo,Cairo,,91714,Egypt,2022-03-12,2024-07-21,Regular,461,google_ads,ar,credit_card,no,yes,tablet
+C0427,Reem,Helmy,reem.helmy427@example.com,01562924852,female,1987-09-27,Cairo,Cairo,150 El Thawra St,24245,Egypt,2022-07-21,09-26-2023,Regular,199,organic,ar,instapay,yes,yes,desktop
+C0467,Mostafa,Samir,mostafa.samir467@example.com,01101091687,male,28/10/1970,Damietta,Damietta,186 Abbas El Akkad St,65088,Egypt,2023-01-20,18/05/2024,Regular,112,organic,ar,credit_card,yes,yes,mobile
+C0210,Farah,Abdelrahman,farah.abdelrahman210@example.com,01225061061,female,1999-05-06,Alexandria,Alexandria,180 Ramses St,13900,Egypt,26/06/2022,2023-01-23,Regular,213,referral,ar,paypal,no,no,mobile
+C0219,Ramy,Fathy,ramy.fathy219@example.com,01058434961,male,1986-02-01,Aswan,Aswan,58 El Haram St,94229,Egypt,2023-01-01,2025-06-06,Regular,200,organic,ar,credit_card,no,yes,mobile
+C0263,Amr,Younis,amr.younis263@example.com,01095268427,male,1976-05-25,Cairo,Cairo,161 El Horreya St,29294,Egypt,2022-02-10,2023-12-08,Regular,48,organic,en,cash_on_delivery,yes,yes,mobile
+C0228,Heba,Said,HEBA.SAID228@EXAMPLE.COM,,female,1961-10-21,Cairo,Cairo,180 Port Said St,76098,Egypt,2025-04-05,2025-12-31,VIP,3281,facebook,ar,cash_on_delivery,yes,yes,mobile
+C0487,Sherif,Samir,sherif.samir487@example.com,01518196423,male,1993-08-22,Giza,Giza,167 El Haram St,51961,Egypt,2022-11-08,2023-09-10,Regular,483,organic,ar,credit_card,no,no,mobile
+C0176,Sameh,Adel,sameh.adel176@example.com,01114396977,male,,Alexandria,Alexandria,133 El Haram St,56134,Egypt,08-31-2024,31/12/2025,Regular,184,tiktok,ar,credit_card,yes,no,desktop
+C0410,Ahmed,Said,AHMED.SAID410@EXAMPLE.COM,01581168369,male,1975-08-28,Giza,Giza,186 Ramses St,48719,Egypt,2022-02-03,2023-04-05,Regular,312,organic,ar,credit_card,yes,yes,mobile
+C0432,Aya,Kamel,aya.kamel432@example.com,01295440452,female,1990-04-12,Giza,Giza,162 Salah Salem St,31658,Egypt,2023-10-28,2025-09-20,VIP,6572,facebook,ar,paypal,no,yes,mobile
+C0084,Nada,Ibrahim,nada.ibrahim84@example.com,+201564573988,female,23/08/1989,Alexandria,Alexandria,90 Ramses St,72162,Egypt,2024-05-01,2024-12-03,Regular,354,organic,ar,credit_card,no,yes,mobile
+C0119,Karim,Ibrahim,karim.ibrahim119@example.com,01268147877,male,18/07/1989,Cairo,Cairo,191 El Haram St,40381,Egypt,28/11/2023,2023-12-19,Regular,316,referral,ar,credit_card,no,yes,mobile
+C0358,Doaa,Ibrahim,doaa.ibrahim358@example.com,01070787990,female,1995-02-03,Assiut,Assiut,185 Abbas El Akkad St,88969,Egypt,2022-10-07,2024-12-04,VIP,5238,referral,ar,credit_card,yes,yes,tablet
+C0482,Nada,Adel,,01571802160,female,09-18-1962,Ismailia,Ismailia,,19740,Egypt,2025-01-02,2025-08-11,Regular,479,facebook,en,vodafone_cash,no,yes,mobile
+C0450,Amr,Gamal,amr.gamal450@example.com,01052889169,male,1983-05-19,Giza,Giza,136 Abbas El Akkad St,97208,Egypt,2022-08-08,2023-10-28,Regular,184,instagram,en,cash_on_delivery,no,yes,mobile
+C0068,Adel,fathy,adel.fathy68@example.com,01005875568,male,1988-06-28,Cairo,Cairo,76 Corniche St,87944,Egypt,2025-03-03,2025-12-31,Regular,351,organic,ar,instapay,no,yes,mobile
+C0145,Manal,Badawi,manal.badawi145@example.com,01022138966,female,1980-05-06,Tanta,Gharbia,170 El Horreya St,53147,Egypt,2023-04-08,23/02/2025,Regular,13,google_ads,ar,vodafone_cash,no,yes,mobile
+C0341,DINA,Gamal,dina.gamal341@example.com,01118430674,female,1979-09-16,Cairo,Cairo,196 El Thawra St,57974,Egypt,2023-06-25,2024-10-24,Regular,381,referral,ar,cash_on_delivery,no,yes,mobile
+C0060,Rania,Nasser,rania.nasser60@example.com,01126377264,female,1986-07-09,Alexandria,Alexandria,146 Abbas El Akkad St,17885,Egypt,2023-05-30,2024-01-31,Regular,324,referral,ar,cash_on_delivery,no,no,desktop
+C0267,Ramy,Samir,ramy.samir267@example.com,01220464987,male,14/08/1976,Cairo,Cairo,190 El Tahrir St,74105,Egypt,2024-05-22,31/12/2025,Regular,285,organic,en,cash_on_delivery,no,no,desktop
+C0106,Farah,Helmy,farah.helmy106@example.com,01283867203,female,31/12/1993,Suez,Suez,145 Corniche St,78424,Egypt,2022-12-18,16/09/2023,VIP,2959,tiktok,ar,credit_card,no,yes,mobile
+C0198,Youssef,Fawzy,youssef.fawzy198@example.com,01153088457,male,1978-10-16,Tanta,Gharbia,133 Ramses St,19009,Egypt,2025-01-03,31/12/2025,VIP,8256,organic,ar,vodafone_cash,no,yes,mobile
+C0056,Mohamed,Zaki,mohamed.zaki56@example.com,01584547544,male,24/08/1964,Giza,Giza,144 Salah Salem St,59407,Egypt,2023-04-13,2024-06-16,Regular,108,organic,ar,cash_on_delivery,no,yes,mobile
+C0500,Ramy,Zaki,ramy.zaki500@example.com,01105425168,male,,Giza,Giza,51 El Thawra St,83695,Egypt,2025-04-01,2025-12-31,Regular,249,google_ads,ar,credit_card,no,yes,mobile
+C0291,Hana,Said,hana.said291@example.com,+201143607721,female,28/02/2002,Cairo,Cairo,123 Abbas El Akkad St,72962,Egypt,19/05/2023,2024-05-16,Regular,98,instagram,ar,cash_on_delivery,no,yes,desktop
+C0057,  Sara ,Morsi,sara.morsi57@example.com,01035648849,female,1995-12-07,Giza,Giza,148 El Tahrir St,42646,Egypt,07-26-2024,12-31-2025,Regular,77,organic,en,vodafone_cash,yes,yes,desktop
+C0400,Walid,Samir,walid.samir400@example.com,01551164177,male,1969-01-30,,Dakahlia,89 El Nasr St,68683,Egypt,07-26-2024,2025-12-31,Regular,292,instagram,en,fawry,yes,yes,mobile
+C0443,KHALED,Lotfy,khaled.lotfy443@example.com,01246945938,male,1994-05-02,Cairo,Cairo,129 El Haram St,44976,Egypt,2022-01-13,2023-02-26,Premium,2345,referral,ar,fawry,no,yes,mobile
+C0089,Mariam,Nasser,mariam.nasser89@example.com,01105924970,female,2003-08-29,Cairo,Cairo,188 El Nasr St,90796,Egypt,2023-01-25,21/08/2023,Premium,775,facebook,en,credit_card,no,yes,mobile
+C0295,Sara,Soliman,sara.soliman295@example.com,01051511220,female,1963-02-11,Cairo,Cairo,60 Abbas El Akkad St,22798,Egypt,2024-06-30,12-20-2024,VIP,5527,organic,ar,paypal,no,yes,mobile
+C0025,Farah,Ezzat,,01187158733,female,10-21-1962,Cairo,Cairo,80 El Tahrir St,40957,Egypt,2022-04-03,2023-03-05,Regular,400,referral,ar,credit_card,yes,yes,mobile
+C0115,Mona,Kamel,mona.kamel115@example.com,01063268487,female,1964-09-15,Giza,Giza,117 Ramses St,79494,Egypt,2024-08-04,2025-06-28,Regular,280,facebook,en,fawry,yes,yes,mobile
+C0140,Ramy,Younis,RAMY.YOUNIS140@EXAMPLE.COM,01146766927,male,1998-05-06,Assiut,Assiut,66 Mostafa El Nahas St,46904,Egypt,26/05/2023,2024-08-12,Regular,459,facebook,ar,credit_card,yes,yes,mobile
+C0438,Shaimaa,Farouk,shaimaa.farouk438@example.com,01193563256,female,1992-06-26,Cairo,Cairo,104 El Tahrir St,65877,Egypt,2024-05-13,2025-12-26,Regular,295,facebook,ar,cash_on_delivery,yes,yes,mobile
+C0032,Karim,Farouk,karim.farouk32@example.com,01235746069,male,1996-04-11,Luxor,Luxor,10 El Thawra St,47195,Egypt,08-15-2022,2023-04-17,Premium,2173,facebook,en,credit_card,yes,yes,mobile
+C0377,Aya,Helmy,aya.helmy377@example.com,01089254469,female,21/11/1989,Alexandria,Alexandria,10 El Thawra St,67233,Egypt,2024-12-25,31/12/2025,Regular,206,organic,ar,credit_card,no,yes,desktop
+C0160,  Farah ,Gamal,FARAH.GAMAL160@EXAMPLE.COM,01159088942,female,03-24-1967,Alexandria,Alexandria,69 Abbas El Akkad St,81263,Egypt,2023-03-03,2025-04-26,Premium,2352,referral,ar,credit_card,no,yes,mobile
+C0178,Mostafa,Said,mostafa.said178@example.com,01261033351,male,1999-07-08,Alexandria,Alexandria,166 El Gomhoria St,52602,Egypt,2023-09-06,29/05/2024,Premium,1402,facebook,en,instapay,no,yes,desktop
+C0195,Amira,Said,amira.said195@example.com,01146666469,female,01-26-2002,Fayoum,Fayoum,150 El Nasr St,88805,Egypt,2024-04-18,31/12/2025,Premium,1240,organic,ar,fawry,yes,no,desktop
+C0273,Mostafa,Hassan,mostafa.hassan273@example.com,01275588101,male,25/02/1969,Tanta,Gharbia,132 Ramses St,44964,Egypt,2023-01-14,08-23-2024,Regular,88,google_ads,ar,credit_card,yes,no,desktop
+C0238,Ramy,Mansour,ramy.mansour238@example.com,01161816208,male,1968-06-24,Giza,Giza,165 Port Said St,21546,Egypt,2022-12-12,24/05/2025,Regular,183,google_ads,ar,paypal,yes,yes,mobile
+C0318,Aya,Mahmoud,aya.mahmoud318@example.com,01567927054,female,1999-01-10,Mansoura,Dakahlia,46 El Tahrir St,36300,Egypt,2023-07-11,2024-07-04,VIP,9421,instagram,ar,instapay,no,no,desktop
+C0436,Youssef,Younis,youssef.younis436@example.com,01040382743,male,1970-04-16,Cairo,Cairo,29 El Thawra St,35782,Egypt,2023-12-21,06-18-2025,Regular,296,facebook,ar,cash_on_delivery,yes,yes,tablet
+C0492,Reem,Helmy,reem.helmy492@example.com,01234542360,female,15/09/1988,Port Said,Port Said,50 El Nasr St,43864,Egypt,2022-12-04,28/06/2024,Regular,261,google_ads,ar,instapay,no,no,mobile
+C0204,Rania,Nabil,rania.nabil204@example.com,01071452117,female,1997-09-11,Assiut,Assiut,150 El Nasr St,87723,Egypt,2023-03-05,2023-07-09,VIP,5734,organic,ar,instapay,no,yes,mobile
+C0129,Nour,Zaki,nour.zaki129@example.com,01140328047,,1987-09-30,Mansoura,Dakahlia,139 El Thawra St,54231,Egypt,2022-03-23,2023-06-19,Regular,381,google_ads,ar,vodafone_cash,yes,yes,mobile
+C0098,Rania,Badawi,rania.badawi98@example.com,01528556270,female,1992-07-16,Tanta,Gharbia,53 El Horreya St,69362,Egypt,2025-01-03,2025-10-12,Regular,2,google_ads,ar,cash_on_delivery,no,yes,mobile
+C0124,  Sameh ,Soliman,sameh.soliman124@example.com,01108850017,male,29/07/2001,Alexandria,Alexandria,50 Corniche St,16722,Egypt,18/02/2024,23/08/2025,VIP,9049,facebook,ar,vodafone_cash,yes,yes,desktop
+C0315,Karim,Badawi,karim.badawi315@example.com,01264036556,male,1968-12-29,Damietta,Cairo,32 Abbas El Akkad St,22286,Egypt,2022-10-17,2023-10-14,Regular,373,instagram,ar,cash_on_delivery,no,yes,tablet
+C0370,Mariam,ibrahim,mariam.ibrahim370@example.com,01078220674,female,1969-04-05,Cairo,Cairo,146 El Gomhoria St,34077,Egypt,2022-08-12,26/11/2022,Regular,348,instagram,ar,instapay,no,yes,mobile
+C0303,Ahmed,Zaki,ahmed.zaki303@example.com,01030787464,male,2004-07-06,Assiut,Assiut,52 El Tahrir St,58612,Egypt,12-29-2023,2025-06-22,Regular,110,google_ads,ar,vodafone_cash,yes,yes,mobile
+C0282,Fady,Aziz,fady.aziz282@example.com,01195214771,male,2002-02-11,Fayoum,Fayoum,112 Corniche St,96981,Egypt,2023-03-27,2025-02-03,Regular,296,organic,ar,credit_card,yes,yes,mobile
+C0099,Dina,Samir,dina.samir99@example.com,01518614067,female,07-31-2003,Hurghada,Red Sea,166 El Tahrir St,61398,Egypt,2024-08-16,2025-01-28,Regular,477,google_ads,ar,credit_card,yes,yes,mobile
+C0357,Mostafa,Fathy,mostafa.fathy357@example.com,01206610141,male,1985-07-27,,Port Said,129 El Haram St,67943,Egypt,2023-06-10,2023-07-31,Premium,1889,facebook,ar,fawry,yes,yes,desktop
+C0197,Sherif,Adel,sherif.adel197@example.com,01281036388,male,1965-10-01,Port Said,Port Said,26 Salah Salem St,73649,Egypt,2023-01-06,28/07/2023,Regular,37,instagram,ar,credit_card,yes,yes,mobile
+C0324,Esraa,Aziz,esraa.aziz324@example.com,01549641352,female,30/11/2003,Aswan,Aswan,155 El Nasr St,19431,Egypt,2024-04-12,2025-11-08,Premium,1293,organic,ar,instapay,yes,no,desktop
+C0331,Sara,Fathy,sara.fathy331@example.com,01053088173,female,2001-07-12,Tanta,Gharbia,60 El Thawra St,60207,Egypt,2022-03-25,09-28-2023,Regular,174,facebook,ar,credit_card,no,yes,mobile
+C0244,Dina,gamal,dina.gamal244@example.com,01173418258,female,2002-08-18,Cairo,Cairo,199 El Haram St,36047,Egypt,2022-05-23,2023-09-02,Regular,163,instagram,ar,vodafone_cash,no,yes,desktop
+C0274,Amira,Adel,amira.adel274@example.com,01565025739,female,1991-10-05,Zagazig,Sharqia,18 El Haram St,33450,Egypt,2023-08-12,2024-08-09,Regular,493,organic,en,credit_card,no,yes,desktop
+C0147,Mohamed,abdelrahman,mohamed.abdelrahman147@example.com,01222047690,male,1985-07-20,Cairo,Cairo,,20332,Egypt,14/08/2022,14/03/2024,Regular,372,instagram,ar,cash_on_delivery,yes,yes,desktop
+C0412,Karim,Nabil,karim.nabil412@example.com,01166240295,male,01-28-1964,,Assiut,106 Corniche St,67695,Egypt,2022-03-05,2024-08-08,Regular,268,instagram,ar,fawry,yes,yes,mobile
+C0390,Mostafa,Gamal,MOSTAFA.GAMAL390@EXAMPLE.COM,01204754445,male,1968-10-12,Aswan,Aswan,192 El Horreya St,13354,Egypt,2025-01-18,12-31-2025,Premium,2249,organic,ar,credit_card,no,yes,mobile
+C0354,Ramy,fathy,ramy.fathy354@example.com,01544104514,male,1964-01-15,Fayoum,Fayoum,190 El Tahrir St,83745,Egypt,16/08/2023,2025-06-01,VIP,7630,facebook,ar,cash_on_delivery,yes,yes,mobile
+C0444,Fady,Shaker,fady.shaker444@example.com,01558463636,male,1968-06-15,Alexandria,Alexandria,13 El Nasr St,14212,Egypt,2022-09-28,2023-04-14,Regular,432,instagram,ar,credit_card,yes,yes,desktop
+C0269,Laila,farouk,laila.farouk269@example.com,01106608285,female,07-14-1981,Cairo,Cairo,55 Mostafa El Nahas St,42161,Egypt,2022-05-31,09-28-2022,Regular,56,organic,en,vodafone_cash,no,yes,mobile
+C0002,Mariam,Aziz,mariam.aziz2@example.com,09048710341,female,1964-06-28,Tanta,Assiut,96 Salah Salem St,13311,Egypt,03-21-2022,2023-11-15,Regular,266,organic,ar,vodafone_cash,no,no,desktop
+C0498,Adel,Mansour,adel.mansour498@example.com,01574652192,male,24/08/1975,Cairo,Cairo,5 El Thawra St,87510,Egypt,2025-02-07,12-31-2025,Regular,409,facebook,ar,cash_on_delivery,yes,no,mobile
+C0109,Sameh,Hegazy,sameh.hegazy109@example.com,01294740170,male,1983-09-05,Port Said,Port Said,33 Salah Salem St,65393,Egypt,2022-12-24,2025-03-13,Regular,436,facebook,ar,cash_on_delivery,yes,yes,mobile
+C0299,Amr,Ezzat,amr.ezzat299@example.com,01118695194,male,1991-11-08,Port Said,Port Said,20 El Haram St,96454,Egypt,2022-10-11,2024-02-07,Regular,195,organic,ar,vodafone_cash,yes,yes,mobile
+C0004,  Ramy ,Sabry,ramy.sabry4@example.com,01220048302,,1964-10-31,Alexandria,Alexandria,13 Ramses St,44419,Egypt,2023-08-08,2025-12-19,Premium,1866,organic,en,cash_on_delivery,yes,yes,mobile
+C0314,  Amr ,Gamal,amr.gamal314@example.com,01076740143,male,2003-05-25,Mansoura,Dakahlia,71 Mostafa El Nahas St,67187,Egypt,2022-03-09,2022-09-27,Regular,277,organic,ar,paypal,yes,yes,tablet
+C0321,Walid,Hassan,,01567636684,male,1984-05-02,Cairo,Cairo,179 El Horreya St,74743,Egypt,2022-05-07,22/07/2022,Premium,1129,organic,ar,credit_card,no,yes,mobile
+C0083,Mostafa,Mahmoud,mostafa.mahmoud83@example.com,01077100767,male,1973-02-07,Cairo,Cairo,127 Port Said St,20465,Egypt,02-19-2023,2023-10-26,Regular,82,google_ads,ar,fawry,yes,yes,mobile
+C0280,Omar,Nasser,omar.nasser280@example.com,01134754174,male,1962-01-11,Zagazig,Sharqia,186 Ramses St,17636,Egypt,2024-05-07,2025-12-31,Regular,35,organic,ar,fawry,no,yes,mobile
+C0054,Sameh,Ezzat,sameh.ezzat54@example.com,01130327707,male,1968-09-10,Fayoum,Fayoum,115 El Haram St,73703,Egypt,2025-04-24,2025-12-31,Regular,278,organic,ar,cash_on_delivery,yes,yes,desktop
+C0281,Amr,Sabry,amr.sabry281@example.com,01002814501,male,1973-12-28,Giza,Giza,43 Salah Salem St,20586,Egypt,2024-08-31,17/11/2024,Regular,424,instagram,ar,fawry,no,yes,mobile
+C0085,Dina,Soliman,dina.soliman85@example.com,01293147732,female,1975-10-08,Fayoum,Fayoum,108 El Nasr St,40494,Egypt,17/06/2022,2023-04-18,Regular,293,organic,ar,paypal,no,yes,desktop
+C0477,Nada,Said,nada.said477@example.com,01010304355,female,1982-03-31,Alexandria,Alexandria,125 El Nasr St,58120,Egypt,2023-10-28,2025-03-03,Premium,1013,instagram,en,cash_on_delivery,no,yes,mobile
+C0180,Mona,Younis,mona.younis180@example.com,01544611401,female,1976-11-06,Giza,Giza,56 Port Said St,27859,Egypt,2023-08-06,2024-01-05,Regular,34,facebook,ar,cash_on_delivery,no,yes,desktop
+C0139,Sherif,Badawi,sherif.badawi139@example.com,01003512001,male,18/10/1966,Suez,Suez,153 Ramses St,38281,Egypt,11-20-2023,01-14-2025,Premium,660,organic,en,fawry,no,yes,mobile
+C0417,AMIRA,Helmy,amira.helmy417@example.com,02888309857,female,1987-12-10,Zagazig,Cairo,87 Abbas El Akkad St,47946,Egypt,2024-03-01,2025-09-06,Premium,1204,facebook,ar,credit_card,no,no,mobile
+C0470,Shaimaa,ibrahim,shaimaa.ibrahim470@example.com,01064127959,,1988-09-09,Cairo,Cairo,176 El Tahrir St,70037,Egypt,2022-10-01,11-18-2024,Regular,407,referral,ar,cash_on_delivery,yes,yes,mobile
+C0241,Khaled,Tawfik,khaled.tawfik241@example.com,01276230421,male,1968-05-10,Cairo,Cairo,119 Port Said St,64628,Egypt,2022-10-13,2023-04-18,Regular,132,google_ads,ar,cash_on_delivery,yes,yes,mobile
+C0075,Rania,Hassan,rania.hassan75@example.com,01544991128,female,1994-10-13,Zagazig,Sharqia,121 Salah Salem St,97423,Egypt,2024-06-07,2025-11-12,Premium,786,instagram,ar,fawry,yes,no,tablet
+C0091,Ramy,Tawfik,ramy.tawfik91@example.com,01036335608,male,,Fayoum,Fayoum,197 Ramses St,19193,Egypt,2025-02-06,2025-12-12,Regular,347,organic,ar,cash_on_delivery,yes,yes,mobile
+C0449,Mona,Younis,mona.younis449@example.com,01013534219,female,24/11/1983,Assiut,Assiut,,26095,Egypt,2024-09-19,2025-12-31,Regular,132,instagram,ar,cash_on_delivery,yes,yes,mobile
+C0453,Fady,samir,fady.samir453@example.com,01596505171,male,25/02/2002,,Giza,184 Abbas El Akkad St,71066,Egypt,2022-05-02,13/06/2023,Premium,2185,facebook,ar,cash_on_delivery,no,yes,mobile
+C0350,Mostafa,Samir,mostafa.samir350@example.com,01269127384,male,1976-04-09,Hurghada,Red Sea,186 Ramses St,60533,Egypt,2023-10-06,2025-09-07,Regular,450,instagram,en,credit_card,no,yes,tablet
+C0024,Shaimaa,tawfik,shaimaa.tawfik24@example.com,01531116546,female,21/01/1978,Tanta,Gharbia,117 Ramses St,91979,Egypt,2024-02-05,2024-08-01,Premium,1339,referral,ar,cash_on_delivery,yes,yes,mobile
+C0141,Manal,Kamel,,,female,1970-10-11,Port Said,Port Said,99 El Nasr St,55429,Egypt,2024-06-13,2025-08-29,Regular,421,organic,ar,cash_on_delivery,yes,yes,mobile
+C0155,Ramy,Helmy,ramy.helmy155@example.com,+201025021664,male,1998-04-16,Zagazig,Sharqia,51 Port Said St,75560,Egypt,06-18-2024,18/08/2024,Regular,61,facebook,ar,fawry,yes,yes,mobile
+C0306,Khaled,Badawi,khaled.badawi306@example.com,01109920600,male,2003-08-05,Cairo,Cairo,77 Port Said St,22453,Egypt,2022-05-03,2022-12-18,Regular,376,organic,en,cash_on_delivery,no,yes,mobile
+C0192,Dina,Badawi,dina.badawi192@example.com,,female,1987-04-29,Assiut,Assiut,14 Port Said St,90026,Egypt,2023-06-08,2025-02-10,Regular,33,organic,ar,credit_card,yes,no,mobile
+C0430,Yasmin,Fawzy,yasmin.fawzy430@example.com,01003035066,female,23/05/1989,Port Said,Port Said,11 El Tahrir St,72493,Egypt,2022-12-12,2023-09-09,VIP,4428,organic,en,instapay,no,yes,mobile
+C0019,Nada,Shaker,nada.shaker19@example.com,01577185628,female,1966-06-12,Cairo,Cairo,,11592,Egypt,2024-07-07,2025-12-27,Regular,355,instagram,ar,credit_card,yes,yes,mobile
+C0323,Laila,Farouk,laila.farouk323@example.com,01071139010,female,1965-09-17,Giza,Giza,22 Ramses St,61052,Egypt,2023-03-08,2025-02-12,Regular,454,referral,ar,cash_on_delivery,yes,yes,mobile
+C0051,Mariam,Tawfik,mariam.tawfik51@example.com,,female,1989-06-15,Alexandria,Alexandria,196 Mostafa El Nahas St,42824,Egypt,2022-08-08,29/08/2024,Regular,22,facebook,en,instapay,no,yes,mobile
+C0039,Amr,Helmy,amr.helmy39@example.com,01145490888,male,1983-11-20,Cairo,Cairo,28 Port Said St,84957,Egypt,2025-06-14,12-31-2025,Premium,2489,organic,ar,vodafone_cash,yes,yes,mobile
+C0194,Adel,Younis,adel.younis194@example.com,01043497729,male,1979-02-14,Giza,Giza,144 Mostafa El Nahas St,94720,Egypt,2022-10-07,2023-03-28,Regular,431,facebook,en,cash_on_delivery,yes,no,mobile
+C0315,Karim,Badawi,karim.badawi315@example.com,01574813713,male,1968-12-29,Cairo,Cairo,32 Abbas El Akkad St,22286,Egypt,2022-10-17,2023-10-14,Regular,373,instagram,ar,cash_on_delivery,no,yes,tablet
+C0189,Karim,Abdelrahman,karim.abdelrahman189@example.com,01098423551,male,,,Port Said,169 Mostafa El Nahas St,23538,Egypt,13/08/2023,2023-10-05,Regular,3,google_ads,ar,credit_card,yes,yes,mobile
+C0425,Hany,Fathy,hany.fathy425@example.com,01505478666,male,01-13-1979,Cairo,Cairo,9 El Haram St,98522,Egypt,21/03/2023,2024-09-20,Regular,165,organic,ar,fawry,no,yes,mobile
+C0436,Youssef,Younis,youssef.younis436@example.com,02575576221,male,1970-04-16,Giza,Cairo,29 El Thawra St,35782,Egypt,2023-12-21,06-18-2025,Regular,296,facebook,ar,cash_on_delivery,yes,yes,tablet
+C0355,Amira,Gamal,amira.gamal355@example.com,01268933862,female,28/07/1992,Cairo,Cairo,59 El Thawra St,75658,Egypt,01-30-2023,06-25-2025,Regular,27,organic,ar,cash_on_delivery,yes,yes,mobile
+C0215,Aya,Lotfy,aya.lotfy215@example.com,01297075945,female,1982-10-16,Suez,Suez,66 El Gomhoria St,69518,Egypt,28/05/2022,2023-10-15,Premium,2107,organic,ar,fawry,yes,yes,mobile
+C0006,Reem,Abdelrahman,reem.abdelrahman6@example.com,01099351667,female,1965-03-10,Ismailia,Ismailia,52 El Tahrir St,78369,Egypt,14/06/2022,13/05/2023,Regular,189,facebook,ar,cash_on_delivery,no,yes,mobile
+C0076,Fady,Ragab,fady.ragab76@example.com,01048652315,male,1974-10-25,Alexandria,Alexandria,111 Port Said St,83319,Egypt,2023-06-05,2025-04-08,Regular,382,google_ads,ar,cash_on_delivery,no,yes,mobile
+C0143,Amr,Nasser,amr.nasser143@example.com,01216886746,male,02-19-1969,Cairo,Cairo,159 Abbas El Akkad St,37264,Egypt,2025-05-13,2025-12-31,Regular,476,organic,ar,fawry,yes,yes,mobile
+C0048,Doaa,Fawzy,,01240553271,female,1986-04-24,Cairo,Cairo,172 El Horreya St,57431,Egypt,2023-11-10,2025-09-24,Regular,421,organic,ar,cash_on_delivery,yes,no,mobile
+C0047,Ramy,Soliman,,01070159343,male,1995-10-07,Alexandria,Alexandria,170 El Gomhoria St,98347,Egypt,2023-08-01,2025-05-16,Regular,295,facebook,ar,cash_on_delivery,yes,yes,desktop
+C0071,Farah,Younis,,+201040900401,female,1996-02-03,Giza,Giza,156 Corniche St,18129,Egypt,2022-08-30,2023-09-14,VIP,8213,referral,ar,paypal,no,yes,mobile
+C0132,Nour,Ezzat,nour.ezzat132@example.com,01147344760,female,08-14-1990,Zagazig,Sharqia,79 Salah Salem St,81441,Egypt,2025-05-30,12-31-2025,Regular,143,google_ads,ar,paypal,no,no,mobile
+C0080,Salma,Mahmoud,salma.mahmoud80@example.com,01278045823,female,07-22-1985,Giza,Giza,122 El Nasr St,51671,Egypt,2022-06-10,18/07/2023,Regular,146,referral,en,instapay,yes,no,mobile
+C0226,Walid,Mahmoud,walid.mahmoud226@example.com,01292453444,male,1987-11-04,Cairo,Cairo,29 El Haram St,68140,Egypt,2024-03-01,12-31-2025,Regular,238,organic,ar,credit_card,yes,yes,desktop
+C0031,Sameh,fawzy,sameh.fawzy31@example.com,01508508801,male,17/03/2001,Aswan,Aswan,52 Salah Salem St,71596,Egypt,2023-12-11,2025-09-30,Regular,15,facebook,ar,credit_card,yes,yes,mobile
+C0012,Manal,Morsi,manal.morsi12@example.com,,female,1998-05-10,Zagazig,Sharqia,175 Corniche St,64853,Egypt,05-17-2023,2024-08-14,Regular,260,instagram,ar,instapay,yes,yes,mobile
+C0391,Aya,Said,aya.said391@example.com,01515268539,female,1966-09-08,,Giza,95 El Nasr St,52431,Egypt,2023-08-03,2024-03-17,Premium,858,organic,ar,credit_card,yes,yes,desktop
+C0151,Reem,Shaker,reem.shaker151@example.com,01054529383,female,08-17-1999,Alexandria,Alexandria,107 El Nasr St,54650,Egypt,2023-02-23,2024-11-25,Regular,198,instagram,ar,cash_on_delivery,no,yes,mobile
+C0230,Hassan,Aziz,hassan.aziz230@example.com,01170943564,male,1980-10-10,Alexandria,Alexandria,177 Port Said St,70571,Egypt,2025-06-05,2025-12-31,Regular,332,facebook,ar,instapay,yes,yes,mobile
+C0495,Amr,Zaki,amr.zaki495@example.com,01191003102,male,1994-09-03,Fayoum,Fayoum,62 El Thawra St,94267,Egypt,2023-06-19,2025-10-01,Regular,321,referral,en,vodafone_cash,yes,yes,mobile
+C0292,Tarek,Abdelrahman,tarek.abdelrahman292@example.com,01262979590,male,1967-01-04,Alexandria,Alexandria,82 Salah Salem St,79942,Egypt,2023-02-15,2024-04-07,Premium,2263,referral,ar,credit_card,yes,no,desktop
+C0116,Nour,Aziz,nour.aziz116@example.com,01078179957,,1990-02-06,Port Said,Port Said,59 El Haram St,84730,Egypt,2022-09-16,2023-12-08,Premium,1024,instagram,ar,vodafone_cash,no,no,mobile
+C0026,Dina,Ezzat,dina.ezzat26@example.com,01580518003,female,30/07/1974,Giza,Giza,31 El Gomhoria St,77017,Egypt,27/08/2023,13/03/2025,Regular,229,referral,en,cash_on_delivery,yes,yes,desktop
+C0407,Ramy,Soliman,ramy.soliman407@example.com,01275257256,male,1988-02-13,Alexandria,Alexandria,179 El Thawra St,84915,Egypt,19/04/2023,2024-03-03,Regular,142,tiktok,ar,instapay,no,yes,mobile
+C0196,Omar,Fathy,omar.fathy196@example.com,01135137625,male,08-25-1976,Mansoura,Dakahlia,149 Corniche St,29752,Egypt,2024-11-07,2025-04-13,VIP,2981,facebook,ar,instapay,no,yes,mobile
+C0225,Yasmin,Badawi,yasmin.badawi225@example.com,01100067404,female,28/07/1995,Cairo,Cairo,169 Abbas El Akkad St,35859,Egypt,2023-05-27,2024-11-24,Regular,145,google_ads,ar,paypal,no,yes,mobile
+C0458,Dina,Aziz,dina.aziz458@example.com,01213978145,female,1981-11-18,Alexandria,Alexandria,115 Mostafa El Nahas St,24424,Egypt,2025-04-08,2025-05-05,Regular,186,instagram,ar,fawry,yes,no,desktop
+C0460,YOUSSEF,Soliman,youssef.soliman460@example.com,01157947982,male,1981-07-04,Mansoura,Dakahlia,199 El Haram St,69931,Egypt,2022-03-17,2023-03-08,Regular,472,instagram,en,paypal,no,yes,mobile
+C0066,  Sherif ,Fathy,sherif.fathy66@example.com,01159671929,male,1979-06-02,Aswan,Aswan,197 Ramses St,51849,Egypt,2023-10-12,2025-02-18,Regular,169,referral,ar,fawry,no,yes,mobile
+C0287,Mostafa,Hassan,mostafa.hassan287@example.com,01003546147,male,1972-09-20,Ismailia,Ismailia,2 El Nasr St,58208,Egypt,2025-03-02,2025-06-27,VIP,7340,google_ads,ar,fawry,no,yes,mobile
+C0046,AMIRA,Ibrahim,amira.ibrahim46@example.com,01175159942,female,1977-11-20,Alexandria,Alexandria,165 El Gomhoria St,31851,Egypt,06-19-2025,2025-12-31,Regular,377,facebook,en,instapay,yes,yes,mobile
+C0469,Hassan,Lotfy,hassan.lotfy469@example.com,01214257550,male,20/05/1992,Mansoura,Dakahlia,7 Abbas El Akkad St,66209,Egypt,2022-02-04,2023-05-22,VIP,3944,tiktok,ar,fawry,yes,yes,desktop
+C0335,Sameh,Nasser,sameh.nasser335@example.com,01005490618,male,1977-06-18,Port Said,Port Said,26 Port Said St,89427,Egypt,2023-12-07,2024-02-10,Regular,488,instagram,ar,cash_on_delivery,no,yes,mobile
+C0170,Ahmed,Mahmoud,ahmed.mahmoud170@example.com,01525780109,male,2003-05-12,Alexandria,Alexandria,72 El Horreya St,59451,Egypt,2025-06-02,31/12/2025,VIP,7628,instagram,en,credit_card,yes,yes,desktop
+C0297,Nada,Hegazy,nada.hegazy297@example.com,01075058832,female,16/03/1999,Cairo,Cairo,75 El Thawra St,50278,Egypt,2022-08-02,2023-02-08,Regular,251,instagram,en,fawry,yes,yes,mobile
+C0440,Ibrahim,Zaki,ibrahim.zaki440@example.com,+201167668784,male,1967-08-07,Cairo,Cairo,20 El Tahrir St,81928,Egypt,2022-03-26,2024-04-10,VIP,3874,google_ads,ar,vodafone_cash,no,yes,tablet
+C0393,Adel,Zaki,adel.zaki393@example.com,01195953742,male,1976-05-24,Giza,Giza,49 Salah Salem St,25115,Egypt,2024-02-27,31/12/2025,Premium,2102,facebook,ar,credit_card,yes,yes,desktop
+C0070,Sameh,Fawzy,sameh.fawzy70@example.com,01561913894,male,2001-09-14,Mansoura,Dakahlia,40 Mostafa El Nahas St,31920,Egypt,06-20-2023,2023-08-21,Regular,102,organic,en,fawry,no,no,desktop
+C0094,Ibrahim,Hegazy,ibrahim.hegazy94@example.com,01174184635,male,1964-04-04,Tanta,Gharbia,198 El Thawra St,56743,Egypt,2022-09-10,2023-04-14,VIP,7200,google_ads,en,fawry,no,no,mobile
+C0069,Omar,Aziz,omar.aziz69@example.com,01081537594,male,21/01/1977,Giza,Giza,189 Corniche St,56693,Egypt,2023-02-26,2023-07-10,Regular,154,organic,ar,cash_on_delivery,no,yes,desktop
+C0022,Adel,Farouk,adel.farouk22@example.com,01143133558,male,1961-12-27,Giza,Giza,130 El Tahrir St,17201,Egypt,22/04/2024,2024-08-18,Premium,1425,referral,ar,instapay,yes,yes,mobile
+C0078,Karim,Zaki,karim.zaki78@example.com,01056455765,male,04-18-1980,Mansoura,Dakahlia,62 Corniche St,83058,Egypt,07-16-2023,2025-07-18,Regular,99,facebook,en,instapay,yes,yes,mobile
+C0463,Aya,Nasser,aya.nasser463@example.com,01068982582,female,2003-10-19,Cairo,Cairo,18 Port Said St,22147,Egypt,2023-08-28,10-16-2025,Premium,1915,instagram,ar,credit_card,no,yes,desktop
+C0320,Mariam,Hegazy,mariam.hegazy320@example.com,01107968295,,1991-11-08,Giza,Giza,163 El Horreya St,22031,Egypt,15/09/2024,10-16-2024,Regular,465,google_ads,en,cash_on_delivery,yes,yes,desktop
+C0237,Salma,Adel,salma.adel237@example.com,01592959108,female,1985-11-03,,Cairo,9 El Thawra St,21171,Egypt,11-15-2022,2023-10-08,Regular,30,facebook,ar,cash_on_delivery,no,no,mobile
+C0397,Mohamed,Zaki,mohamed.zaki397@example.com,01213688040,male,09-14-1989,Giza,Giza,147 El Horreya St,57812,Egypt,2025-04-22,12-31-2025,Regular,425,instagram,en,cash_on_delivery,no,yes,mobile
+C0126,NOUR,Salem,,+201080757417,female,20/01/1986,Alexandria,Alexandria,70 El Tahrir St,71110,Egypt,22/11/2022,01-30-2025,Premium,1993,facebook,en,instapay,yes,yes,mobile
+C0229,Sara,Shaker,sara.shaker229@example.com,,female,02-25-1986,Alexandria,Alexandria,96 El Gomhoria St,99222,Egypt,2023-01-05,2024-10-30,Premium,672,facebook,en,credit_card,no,no,mobile
+C0307,Walid,Helmy,walid.helmy307@example.com,01594163582,male,12-29-1972,Luxor,Luxor,147 Salah Salem St,80392,Egypt,02-20-2023,2023-10-26,VIP,5706,instagram,ar,credit_card,no,yes,mobile
+C0043,Yasmin,Nabil,yasmin.nabil43@example.com,01170082843,female,2003-01-15,Zagazig,Sharqia,131 El Haram St,24184,Egypt,2024-08-10,2025-06-01,Regular,463,instagram,en,credit_card,no,yes,mobile
+C0005,Ramy,Gamal,ramy.gamal5@example.com,01141973931,male,1962-04-15,Mansoura,Dakahlia,78 Port Said St,36309,Egypt,10-15-2024,2025-12-31,Regular,8,organic,en,vodafone_cash,yes,yes,desktop
+C0340,Amira,Lotfy,amira.lotfy340@example.com,01298827119,female,09-24-2003,Alexandria,Alexandria,71 Abbas El Akkad St,36360,Egypt,2022-04-29,2024-06-17,Regular,465,instagram,en,vodafone_cash,yes,yes,desktop
+C0065,Hany,Sabry,hany.sabry65@example.com,01174486642,male,14/10/1979,Tanta,Gharbia,193 Abbas El Akkad St,26496,Egypt,01-23-2024,2025-10-20,Premium,1528,facebook,ar,cash_on_delivery,yes,no,mobile
+C0363,  Ali ,Mahmoud,ali.mahmoud363@example.com,01525874994,male,07-31-1997,Suez,Suez,3 Ramses St,67646,Egypt,2025-05-12,2025-06-22,Regular,445,google_ads,ar,vodafone_cash,yes,yes,desktop
+C0110,Yasmin,nasser,yasmin.nasser110@example.com,01253396633,female,1997-03-16,Alexandria,Alexandria,,55787,Egypt,12-28-2022,28/07/2023,Regular,218,google_ads,ar,credit_card,no,yes,mobile
+C0256,Khaled,Abdelrahman,khaled.abdelrahman256@example.com,01059441878,male,1999-03-19,Giza,Giza,144 Abbas El Akkad St,25876,Egypt,05-25-2024,2024-11-10,Premium,1185,referral,ar,credit_card,no,yes,mobile
+C0329,Khaled,Nasser,khaled.nasser329@example.com,01002880156,male,1988-03-08,Assiut,Assiut,140 El Nasr St,66347,Egypt,2022-02-03,2023-01-22,Regular,459,facebook,ar,credit_card,no,yes,mobile
+C0206,Tarek,Helmy,tarek.helmy206@example.com,01573466491,male,18/10/1972,Mansoura,Dakahlia,131 Mostafa El Nahas St,12132,Egypt,10-14-2024,31/12/2025,VIP,8612,google_ads,ar,cash_on_delivery,yes,yes,mobile
+C0148,Karim,Helmy,karim.helmy148@example.com,01277423686,male,1995-05-26,Alexandria,Alexandria,9 Mostafa El Nahas St,25658,Egypt,2025-04-09,31/12/2025,Regular,40,facebook,ar,fawry,yes,yes,mobile
+C0007,Omar,Zaki,omar.zaki7@example.com,01157581445,male,1980-09-09,Giza,Giza,8 El Gomhoria St,39975,Egypt,2023-07-08,2024-12-28,Regular,144,google_ads,en,fawry,no,yes,mobile
+C0288,NOUR,Kamel,nour.kamel288@example.com,01031876777,female,1962-09-10,,Giza,93 Corniche St,86260,Egypt,13/11/2024,2025-05-12,Regular,5,tiktok,ar,credit_card,no,no,desktop
+C0285,Ramy,Shaker,ramy.shaker285@example.com,01153518715,male,2001-01-08,Hurghada,Red Sea,165 Port Said St,38937,Egypt,2024-05-19,05-26-2025,Regular,422,referral,ar,instapay,yes,yes,desktop
+C0333,Walid,Abdelrahman,walid.abdelrahman333@example.com,01084506667,male,1973-07-05,Alexandria,Alexandria,67 El Thawra St,68127,Egypt,2022-12-09,07-20-2023,Regular,194,google_ads,ar,cash_on_delivery,yes,yes,mobile
+C0304,Doaa,Lotfy,doaa.lotfy304@example.com,01233296181,,1962-11-03,Tanta,Gharbia,41 El Gomhoria St,12458,Egypt,2025-01-26,2025-09-29,Premium,1340,organic,ar,cash_on_delivery,yes,yes,mobile
+C0260,Heba,Adel,heba.adel260@example.com,01599925996,female,1979-04-22,Alexandria,Alexandria,165 El Haram St,35290,Egypt,2025-06-19,31/12/2025,Regular,346,organic,ar,credit_card,no,yes,mobile
+C0283,Salma,Mahmoud,salma.mahmoud283@example.com,01278209573,female,,Alexandria,Alexandria,88 El Tahrir St,86338,Egypt,2023-02-18,2025-07-09,Regular,171,facebook,ar,credit_card,yes,yes,tablet
+C0123,Salma,Farouk,salma.farouk123@example.com,01597746241,female,1964-09-04,Hurghada,Red Sea,198 El Haram St,80072,Egypt,2024-01-14,03-13-2025,VIP,4007,instagram,ar,instapay,yes,yes,mobile
+C0079,Nour,Sabry,nour.sabry79@example.com,01209812938,female,2003-08-14,Zagazig,Sharqia,101 El Horreya St,99881,Egypt,26/11/2022,2023-05-30,VIP,5904,organic,en,credit_card,yes,no,mobile
+C0435,RAMY,Abdelrahman,ramy.abdelrahman435@example.com,01266512921,male,1996-05-11,Suez,Suez,93 Salah Salem St,22366,Egypt,29/07/2023,02-25-2024,Regular,189,google_ads,ar,credit_card,no,yes,desktop
+C0409,Shaimaa,Ragab,shaimaa.ragab409@example.com,01276337818,female,1965-09-28,Giza,Giza,,57498,Egypt,2023-08-16,03-31-2025,Regular,399,google_ads,en,cash_on_delivery,yes,no,mobile
+C0152,Amr,Aziz,amr.aziz152@example.com,01546223814,male,1999-07-18,Assiut,Assiut,30 El Tahrir St,24257,Egypt,2023-02-16,2023-09-06,Regular,493,instagram,en,fawry,yes,yes,tablet
+C0362,Doaa,Lotfy,DOAA.LOTFY362@EXAMPLE.COM,01543364414,female,11-17-2001,Port Said,Port Said,72 Mostafa El Nahas St,99320,Egypt,2024-08-16,2025-12-31,Regular,414,google_ads,en,fawry,yes,no,mobile
+C0164,Hany,salem,hany.salem164@example.com,01077251356,,1982-05-06,Cairo,Cairo,148 Corniche St,36853,Egypt,2025-03-10,2025-12-17,Regular,188,google_ads,en,fawry,no,yes,desktop
+C0372,Salma,Salem,salma.salem372@example.com,01089377610,female,28/11/2003,Cairo,Cairo,19 El Nasr St,59738,Egypt,2024-11-16,2025-06-18,Regular,478,organic,ar,vodafone_cash,yes,yes,desktop
+C0266,Heba,Badawi,heba.badawi266@example.com,01005872278,female,01-21-1984,Cairo,Cairo,156 El Gomhoria St,80667,Egypt,2022-05-02,2023-12-01,Regular,75,referral,ar,credit_card,yes,no,mobile
+C0411,Mostafa,Badawi,mostafa.badawi411@example.com,01532924452,male,,Suez,Suez,123 El Tahrir St,28977,Egypt,2023-11-08,2024-01-10,Regular,473,organic,ar,fawry,no,yes,mobile
+C0356,Manal,Nasser,manal.nasser356@example.com,01161439082,female,1963-06-26,Alexandria,Alexandria,163 Ramses St,83553,Egypt,04-15-2023,16/05/2024,Premium,2135,facebook,ar,cash_on_delivery,no,yes,mobile
+C0374,Adel,Mahmoud,adel.mahmoud374@example.com,01247325020,male,1969-11-03,Giza,Giza,166 El Nasr St,31582,Egypt,2023-05-24,2024-08-18,Regular,293,instagram,ar,vodafone_cash,yes,yes,desktop
+C0279,Mahmoud,Gamal,mahmoud.gamal279@example.com,01096899751,male,1977-06-28,Suez,Suez,58 Salah Salem St,96472,Egypt,2023-04-16,2025-09-25,Regular,53,instagram,ar,paypal,yes,no,desktop
+C0144,Hany,shaker,hany.shaker144@example.com,01515505735,male,1980-12-16,Giza,Giza,127 El Nasr St,86095,Egypt,2024-02-18,2025-07-13,Regular,33,google_ads,ar,credit_card,no,yes,mobile
+C0326,Karim,Said,karim.said326@example.com,01020462046,male,1997-11-23,Cairo,Cairo,66 Ramses St,57610,Egypt,11-16-2024,2025-12-31,Regular,208,organic,ar,cash_on_delivery,yes,yes,desktop
+C0330,Nour,Hassan,nour.hassan330@example.com,01297206595,female,09-17-1965,Giza,Giza,145 Salah Salem St,33772,Egypt,2022-07-07,2024-10-09,Regular,243,organic,ar,cash_on_delivery,yes,yes,tablet
+C0200,Amira,Said,amira.said200@example.com,01062323307,female,30/04/1965,Giza,Giza,41 El Gomhoria St,80679,Egypt,2022-08-02,03-28-2023,VIP,5323,tiktok,ar,fawry,no,yes,mobile
+C0042,Mariam,Ibrahim,mariam.ibrahim42@example.com,01142624607,female,2003-09-09,Mansoura,Dakahlia,191 El Gomhoria St,82117,Egypt,2025-02-12,2025-11-01,Regular,314,organic,ar,credit_card,yes,yes,mobile
+C0250,MOHAMED,Farouk,mohamed.farouk250@example.com,,male,2003-11-06,Zagazig,Sharqia,130 El Nasr St,24905,Egypt,2023-06-25,2024-06-14,Regular,182,facebook,ar,paypal,no,yes,mobile
+C0484,Farah,Aziz,farah.aziz484@example.com,01250263018,female,1996-12-30,Alexandria,Alexandria,132 Port Said St,71903,Egypt,2023-02-13,2023-09-08,VIP,8664,instagram,en,fawry,no,yes,desktop
+C0426,Hassan,Younis,hassan.younis426@example.com,01552276289,male,03-23-1968,Giza,Giza,22 El Thawra St,54779,Egypt,2023-12-18,2025-12-31,Regular,45,organic,ar,credit_card,yes,yes,mobile
+C0232,Reem,Soliman,reem.soliman232@example.com,+201277153659,female,1983-07-02,Cairo,Cairo,190 Salah Salem St,39890,Egypt,30/03/2022,2022-10-07,Regular,342,facebook,ar,credit_card,yes,yes,mobile
+C0246,Omar,Mansour,omar.mansour246@example.com,01179604737,male,1978-03-23,Alexandria,Alexandria,7 Port Said St,20748,Egypt,11-28-2024,31/12/2025,Premium,956,organic,ar,instapay,no,yes,mobile
+C0416,Rania,Abdelrahman,rania.abdelrahman416@example.com,01071240399,female,1979-09-14,Damietta,Damietta,129 Mostafa El Nahas St,16775,Egypt,2023-09-13,2024-09-18,Regular,50,organic,en,vodafone_cash,no,yes,mobile
+C0368,Walid,Nasser,walid.nasser368@example.com,,male,1967-02-02,Ismailia,Ismailia,85 Port Said St,32439,Egypt,08-13-2022,2023-04-29,Regular,161,organic,ar,fawry,yes,yes,mobile
+C0346,Tarek,Hassan,tarek.hassan346@example.com,01232146352,male,15/07/1980,,Assiut,157 Corniche St,77216,Egypt,11-25-2022,2024-10-08,Regular,382,google_ads,ar,cash_on_delivery,yes,yes,mobile
+C0264,Shaimaa,Younis,shaimaa.younis264@example.com,01519337021,female,,Cairo,Cairo,139 Salah Salem St,30114,Egypt,10-22-2023,2025-12-05,Regular,118,instagram,ar,credit_card,yes,no,desktop
+C0030,RAMY,Lotfy,ramy.lotfy30@example.com,01156363134,male,1985-12-16,Giza,Giza,74 El Tahrir St,52298,Egypt,14/03/2023,27/05/2025,Regular,281,organic,ar,vodafone_cash,yes,yes,mobile
+C0239,Walid,Morsi,WALID.MORSI239@EXAMPLE.COM,01581060797,male,1982-02-24,Alexandria,Alexandria,5 El Thawra St,29392,Egypt,2023-08-31,2025-11-02,VIP,4183,referral,en,cash_on_delivery,yes,yes,desktop
+C0251,Hassan,Younis,hassan.younis251@example.com,01223211145,male,1971-01-12,Giza,Giza,104 Mostafa El Nahas St,20002,Egypt,2023-10-09,2024-08-08,Premium,798,referral,ar,cash_on_delivery,no,yes,desktop
+C0163,Hany,Ibrahim,hany.ibrahim163@example.com,01081514178,male,1966-09-27,Cairo,Cairo,53 Ramses St,89537,Egypt,2023-05-30,2023-10-21,Premium,1073,facebook,ar,cash_on_delivery,no,yes,tablet
+C0150,Mahmoud,Nasser,mahmoud.nasser150@example.com,01537675202,male,1974-11-18,Cairo,Cairo,29 El Haram St,42959,Egypt,2024-12-25,2025-04-01,Regular,131,instagram,ar,paypal,no,yes,mobile
+C0417,AMIRA,Helmy,amira.helmy417@example.com,01083083716,female,1987-12-10,Cairo,Cairo,87 Abbas El Akkad St,47946,Egypt,2024-03-01,2025-09-06,Premium,1204,facebook,ar,credit_card,no,no,mobile
+C0413,Amr,Ragab,amr.ragab413@example.com,01068777462,male,1981-03-27,Fayoum,Fayoum,36 Abbas El Akkad St,82119,Egypt,2025-04-02,10-18-2025,Regular,12,facebook,ar,credit_card,yes,yes,mobile
+C0095,Doaa,Ezzat,doaa.ezzat95@example.com,01178269611,female,1973-10-03,Cairo,Cairo,129 El Horreya St,64549,Egypt,2022-07-27,2024-10-22,Regular,308,tiktok,en,paypal,no,yes,mobile
+C0347,Manal,Farouk,manal.farouk347@example.com,01866404194,female,24/10/1998,Mansoura,Alexandria,6 Port Said St,83976,Egypt,22/02/2023,2024-08-17,Regular,418,tiktok,ar,cash_on_delivery,yes,yes,desktop
+C0222,Sameh,Lotfy,sameh.lotfy222@example.com,01115301508,male,1990-01-27,Alexandria,Alexandria,129 El Nasr St,64146,Egypt,2022-07-16,2023-02-28,VIP,5608,organic,ar,credit_card,no,yes,mobile
+C0086,Yasmin,Lotfy,,01548032840,female,1984-12-12,Tanta,Gharbia,172 Port Said St,21920,Egypt,04-16-2024,2025-03-06,Regular,305,instagram,ar,fawry,yes,yes,mobile
+C0188,Ibrahim,Fawzy,ibrahim.fawzy188@example.com,01573116723,male,05-25-1985,Damietta,Damietta,116 El Nasr St,61066,Egypt,2022-11-25,2023-11-22,Regular,144,organic,en,cash_on_delivery,no,yes,mobile
+C0090,Nada,nasser,nada.nasser90@example.com,,female,1975-07-23,Cairo,Cairo,152 Ramses St,79472,Egypt,26/01/2022,03-22-2023,Premium,1555,instagram,ar,cash_on_delivery,yes,yes,mobile
+C0461,Yasmin,Farouk,yasmin.farouk461@example.com,01084078343,female,2001-06-23,Mansoura,Dakahlia,152 El Tahrir St,91587,Egypt,2023-03-10,2024-03-18,VIP,3807,organic,ar,cash_on_delivery,yes,no,mobile
+C0035,Doaa,Fawzy,doaa.fawzy35@example.com,01095995412,female,1996-01-22,Cairo,Cairo,178 El Gomhoria St,85280,Egypt,2025-06-12,2025-09-09,Regular,14,tiktok,ar,credit_card,yes,yes,desktop
+C0218,Omar,Shaker,omar.shaker218@example.com,01093547957,male,1991-01-20,Cairo,Cairo,73 El Gomhoria St,59899,Egypt,2025-06-28,12-31-2025,Premium,1832,instagram,en,fawry,no,yes,mobile
+C0073,SAMEH,gamal,sameh.gamal73@example.com,01281233875,male,14/11/1992,Alexandria,Alexandria,36 El Gomhoria St,83065,Egypt,29/05/2023,2023-12-31,Regular,247,organic,ar,cash_on_delivery,yes,yes,desktop
+C0306,Khaled,Badawi,khaled.badawi306@example.com,01109920600,male,2003-08-05,Cairo,Cairo,77 Port Said St,22453,Egypt,2022-05-03,2022-12-18,Regular,376,organic,en,cash_on_delivery,no,yes,mobile
+C0221,Khaled,Farouk,khaled.farouk221@example.com,01167760415,male,1988-03-13,Alexandria,Alexandria,83 Port Said St,52316,Egypt,2025-04-21,2025-12-31,Regular,286,facebook,ar,credit_card,yes,yes,desktop
+C0048,Doaa,Fawzy,,01240553271,female,1986-04-24,Cairo,Cairo,172 El Horreya St,57431,Egypt,2023-11-10,2025-09-24,Regular,421,organic,ar,cash_on_delivery,yes,no,mobile
+C0120,Youssef,Farouk,YOUSSEF.FAROUK120@EXAMPLE.COM,01189625717,male,2002-07-19,Cairo,Cairo,57 El Tahrir St,77944,Egypt,2024-06-13,2025-12-31,Premium,561,organic,ar,paypal,no,yes,desktop
+C0111,Amr,Nasser,amr.nasser111@example.com,01560266075,male,2003-09-05,Mansoura,Dakahlia,72 El Haram St,40521,Egypt,2022-12-25,2024-04-23,Regular,46,organic,ar,instapay,no,yes,mobile
+C0013,Aya,Nasser,aya.nasser13@example.com,01284101943,female,26/04/2003,Cairo,Cairo,199 El Nasr St,30247,Egypt,07-15-2022,25/08/2022,Regular,61,organic,ar,credit_card,yes,yes,mobile
+C0199,Sherif,Ibrahim,sherif.ibrahim199@example.com,01061697452,male,10-17-1965,Aswan,Aswan,152 Ramses St,96453,Egypt,2023-12-30,12-31-2025,Regular,150,facebook,ar,fawry,yes,yes,mobile
+C0214,Ramy,Morsi,ramy.morsi214@example.com,01145433960,male,1983-06-03,Fayoum,Fayoum,119 El Nasr St,62326,Egypt,05-28-2022,2024-10-12,Regular,244,google_ads,ar,paypal,yes,yes,desktop
+C0485,Sameh,Fawzy,sameh.fawzy485@example.com,01230754835,male,1992-05-20,Cairo,Cairo,177 Mostafa El Nahas St,71450,Egypt,03-15-2023,2024-03-15,Premium,1567,tiktok,ar,cash_on_delivery,no,yes,mobile
+C0235,Fady,Salem,fady.salem235@example.com,01561911094,male,1980-02-17,Cairo,Cairo,78 El Tahrir St,52182,Egypt,2024-01-22,06-19-2025,Regular,413,facebook,ar,paypal,no,no,desktop
+C0462,Khaled,Soliman,khaled.soliman462@example.com,01119050696,male,,Alexandria,Alexandria,6 El Haram St,55077,Egypt,2022-10-02,2025-01-29,Regular,252,instagram,ar,cash_on_delivery,yes,yes,mobile
+C0386,Youssef,Morsi,YOUSSEF.MORSI386@EXAMPLE.COM,01244807299,male,1966-11-29,Giza,Giza,163 Ramses St,23295,Egypt,2025-01-21,2025-08-31,Regular,101,referral,en,fawry,yes,yes,mobile
+C0431,Omar,Helmy,omar.helmy431@example.com,01556801368,male,1967-11-03,Giza,Giza,64 Corniche St,30132,Egypt,2022-06-18,28/01/2023,Premium,2423,facebook,ar,vodafone_cash,yes,yes,mobile
+C0097,Karim,Fawzy,karim.fawzy97@example.com,01245305802,male,,Luxor,Luxor,64 Abbas El Akkad St,56696,Egypt,2025-04-14,2025-09-18,Regular,449,organic,ar,cash_on_delivery,yes,yes,desktop
+C0348,Shaimaa,Ibrahim,shaimaa.ibrahim348@example.com,01511925210,female,1977-05-20,Aswan,Aswan,2 Ramses St,37210,Egypt,17/08/2024,2024-12-10,Regular,48,instagram,ar,cash_on_delivery,yes,yes,mobile
+C0298,Ramy,abdelrahman,ramy.abdelrahman298@example.com,01532334023,male,1985-07-14,Cairo,Cairo,137 El Gomhoria St,57625,Egypt,19/09/2023,2025-12-13,Regular,61,google_ads,ar,credit_card,no,yes,mobile
+C0064,Amira,Nabil,amira.nabil64@example.com,01030669705,female,05-22-1978,Tanta,Gharbia,61 Mostafa El Nahas St,99490,Egypt,2024-07-07,2024-10-29,Regular,94,facebook,en,credit_card,yes,yes,mobile
+C0223,Yasmin,Nasser,yasmin.nasser223@example.com,01277176305,female,1965-02-10,Cairo,Cairo,7 El Gomhoria St,61312,Egypt,2022-02-03,2024-01-02,Premium,2342,google_ads,ar,cash_on_delivery,yes,yes,desktop
+C0096,Amr,Tawfik,amr.tawfik96@example.com,01221795574,male,22/06/1967,Giza,Giza,49 Port Said St,91652,Egypt,2024-09-19,2025-12-31,Regular,21,facebook,ar,credit_card,no,no,desktop
+C0014,Mariam,tawfik,mariam.tawfik14@example.com,01242890730,female,1993-12-10,Giza,Giza,120 Salah Salem St,22858,Egypt,2025-03-22,2025-12-31,Regular,454,google_ads,en,fawry,no,yes,tablet
+C0328,Mohamed,Sabry,mohamed.sabry328@example.com,01230376992,male,2002-06-14,Giza,Giza,38 El Tahrir St,34530,Egypt,2022-08-03,2023-02-08,Regular,268,google_ads,en,cash_on_delivery,yes,yes,tablet
+C0018,Khaled,Ibrahim,khaled.ibrahim18@example.com,01000733094,male,1983-09-03,Port Said,Port Said,85 Abbas El Akkad St,31571,Egypt,2024-07-15,2025-01-24,Regular,29,instagram,ar,credit_card,no,yes,mobile
+C0419,Amr,Fathy,amr.fathy419@example.com,01572586413,male,22/03/1998,Giza,Giza,,38215,Egypt,2023-01-03,2023-03-31,Regular,422,referral,ar,cash_on_delivery,no,yes,desktop
+C0247,Mariam,Zaki,mariam.zaki247@example.com,01570514388,female,1970-02-08,Giza,Giza,118 El Tahrir St,52554,Egypt,2024-01-05,2025-11-25,Regular,382,referral,ar,vodafone_cash,yes,yes,desktop
+C0429,Mohamed,Soliman,mohamed.soliman429@example.com,01204522230,male,1968-05-08,Mansoura,Dakahlia,59 Port Said St,97246,Egypt,2024-08-20,31/12/2025,Regular,91,facebook,ar,cash_on_delivery,yes,no,mobile
+C0375,Doaa,Kamel,doaa.kamel375@example.com,01054563891,female,1977-04-04,Luxor,Luxor,95 Port Said St,61098,Egypt,2024-06-11,2025-12-31,Regular,95,organic,ar,cash_on_delivery,yes,yes,mobile
+C0208,Amira,Fawzy,amira.fawzy208@example.com,01501941332,female,1973-09-02,Suez,Suez,130 Mostafa El Nahas St,32613,Egypt,2024-12-06,12-31-2025,Regular,274,organic,ar,credit_card,yes,yes,mobile
+C0091,Ramy,Tawfik,ramy.tawfik91@example.com,01036335608,male,,Fayoum,Fayoum,197 Ramses St,19193,Egypt,2025-02-06,2025-12-12,Regular,347,organic,ar,cash_on_delivery,yes,yes,mobile
+C0308,Nour,Mahmoud,nour.mahmoud308@example.com,01068494486,female,23/12/1973,Cairo,Cairo,30 Corniche St,81803,Egypt,07-15-2022,2022-11-13,Regular,446,referral,en,fawry,yes,yes,desktop
+C0476,FARAH,Salem,farah.salem476@example.com,01106109462,female,1981-02-07,Tanta,Gharbia,29 El Horreya St,44020,Egypt,2023-06-24,2024-01-04,Regular,401,organic,ar,cash_on_delivery,no,yes,mobile
+C0345,Esraa,Hassan,esraa.hassan345@example.com,01028834112,female,1980-07-19,Cairo,Cairo,,22508,Egypt,2024-01-20,2025-05-17,Premium,1070,organic,ar,cash_on_delivery,yes,yes,desktop
+C0366,Mona,Kamel,mona.kamel366@example.com,01147422649,female,1961-08-01,Fayoum,Fayoum,,37848,Egypt,2022-04-20,2024-02-23,VIP,6723,facebook,ar,credit_card,yes,no,mobile
+C0383,Shaimaa,Abdelrahman,shaimaa.abdelrahman383@example.com,01272765369,female,1985-05-02,Damietta,Damietta,75 El Tahrir St,66450,Egypt,2025-03-17,2025-12-31,VIP,8750,google_ads,ar,instapay,yes,yes,mobile
+C0385,Mohamed,Tawfik,mohamed.tawfik385@example.com,00322314076,male,1975-12-28,Damietta,Cairo,32 Salah Salem St,81907,Egypt,2022-08-23,2024-08-10,Regular,3,organic,en,credit_card,yes,yes,mobile
+C0040,Dina,Hassan,dina.hassan40@example.com,01045328571,female,1982-03-19,Zagazig,Sharqia,98 Ramses St,77163,Egypt,28/07/2023,21/01/2024,Regular,434,facebook,ar,instapay,yes,yes,mobile
+C0087,OMAR,Kamel,omar.kamel87@example.com,01120495878,male,1976-08-22,Cairo,Cairo,79 El Gomhoria St,25332,Egypt,2024-07-24,2025-01-03,Regular,107,facebook,ar,fawry,yes,no,mobile
+C0182,MOSTAFA,Farouk,mostafa.farouk182@example.com,01550629061,male,19/07/1964,Cairo,Cairo,68 El Gomhoria St,43929,Egypt,2022-11-03,27/04/2023,Regular,85,google_ads,en,cash_on_delivery,no,yes,mobile
+C0379,Ibrahim,Helmy,ibrahim.helmy379@example.com,,male,1999-03-14,Tanta,Gharbia,152 El Tahrir St,96882,Egypt,2025-06-14,31/12/2025,Regular,335,organic,ar,cash_on_delivery,no,yes,mobile
+C0146,  Reem ,Ezzat,reem.ezzat146@example.com,01564467454,female,1960-03-30,Zagazig,Sharqia,,74881,Egypt,21/07/2023,2024-11-28,Regular,201,google_ads,ar,fawry,yes,yes,mobile
+C0159,Mona,Said,mona.said159@example.com,01547842920,female,29/03/1990,Tanta,Gharbia,30 El Horreya St,56617,Egypt,2024-11-03,2025-12-31,Premium,775,organic,en,credit_card,yes,yes,mobile
+C0455,Heba,Badawi,HEBA.BADAWI455@EXAMPLE.COM,01196033225,female,06-17-1972,Damietta,Damietta,20 El Thawra St,42622,Egypt,11-25-2024,31/12/2025,Regular,187,google_ads,ar,instapay,no,yes,mobile
+C0405,FADY,Abdelrahman,fady.abdelrahman405@example.com,01552322496,male,1989-05-02,Damietta,Damietta,103 Mostafa El Nahas St,55617,Egypt,2023-05-05,04-22-2024,Regular,94,organic,ar,cash_on_delivery,no,no,tablet
+C0497,Youssef,Zaki,youssef.zaki497@example.com,01277567131,male,1973-07-28,,Gharbia,46 Corniche St,15690,Egypt,2024-10-19,2025-01-19,Regular,373,facebook,ar,cash_on_delivery,yes,yes,desktop
+C0388,Nada,Nabil,,01268575412,female,1962-11-06,Cairo,Cairo,148 Mostafa El Nahas St,83449,Egypt,2025-05-29,12-31-2025,Premium,2473,organic,ar,credit_card,yes,yes,mobile
+C0201,Adel,Zaki,ADEL.ZAKI201@EXAMPLE.COM,01549161544,male,1999-08-27,Giza,Giza,95 El Thawra St,71242,Egypt,04-13-2023,07-20-2025,VIP,7172,google_ads,ar,cash_on_delivery,yes,yes,mobile
+C0293,Amira,adel,,,female,1992-06-30,Giza,Giza,62 Abbas El Akkad St,36826,Egypt,2022-10-28,05-30-2023,Regular,485,referral,ar,vodafone_cash,yes,yes,mobile
+C0349,  HASSAN ,Tawfik,hassan.tawfik349@example.com,01104403259,male,1972-08-05,Cairo,Cairo,184 Salah Salem St,37984,Egypt,2022-09-15,2023-01-02,Regular,76,facebook,ar,credit_card,yes,yes,desktop
+C0072,Hassan,Soliman,hassan.soliman72@example.com,01267276275,male,,Zagazig,Sharqia,23 Abbas El Akkad St,76380,Egypt,2024-04-05,2025-06-12,Regular,46,organic,ar,credit_card,no,yes,tablet
+C0421,Shaimaa,Sabry,shaimaa.sabry421@example.com,+201257866722,female,1974-08-26,Cairo,Cairo,128 Ramses St,87409,Egypt,2022-11-26,2024-03-04,Regular,488,facebook,en,credit_card,no,yes,mobile
+C0473,Ramy,Shaker,ramy.shaker473@example.com,01182387605,male,1986-11-26,Cairo,Cairo,155 Mostafa El Nahas St,61356,Egypt,2023-06-14,2025-04-05,Regular,418,tiktok,ar,cash_on_delivery,yes,yes,desktop
+C0402,Farah,ibrahim,farah.ibrahim402@example.com,01580195466,female,1996-01-10,Giza,Giza,2 Abbas El Akkad St,41232,Egypt,2023-12-24,2025-12-31,Regular,328,organic,ar,credit_card,no,yes,desktop
+C0433,Nada,Fathy,nada.fathy433@example.com,,female,1967-04-18,Alexandria,Alexandria,29 Ramses St,16745,Egypt,2022-07-27,2023-01-29,Premium,1165,organic,ar,fawry,yes,no,mobile
+C0281,Amr,Sabry,amr.sabry281@example.com,09234428693,male,1973-12-28,Luxor,Giza,43 Salah Salem St,20586,Egypt,2024-08-31,17/11/2024,Regular,424,instagram,ar,fawry,no,yes,mobile
+C0169,Sherif,Lotfy,sherif.lotfy169@example.com,01513290235,male,1963-06-14,Giza,Giza,81 El Horreya St,65960,Egypt,2025-04-09,2025-12-31,Regular,368,facebook,ar,cash_on_delivery,no,yes,mobile
+C0352,Mohamed,Tawfik,mohamed.tawfik352@example.com,01064784811,male,13/08/1977,Cairo,Cairo,129 Mostafa El Nahas St,25236,Egypt,08-15-2024,12-31-2025,Regular,362,referral,ar,credit_card,no,no,mobile
+C0428,Hana,Ezzat,hana.ezzat428@example.com,01203672171,female,1974-06-07,Zagazig,Sharqia,148 El Horreya St,37935,Egypt,2023-05-07,2025-07-10,Premium,778,facebook,en,credit_card,yes,yes,tablet
+C0134,NOUR,Ragab,nour.ragab134@example.com,01129423569,female,1985-04-27,Giza,Giza,8 Port Said St,37022,Egypt,05-25-2023,2023-08-06,Premium,582,organic,ar,cash_on_delivery,no,yes,mobile
+C0061,Esraa,Helmy,esraa.helmy61@example.com,,female,12-25-1985,Cairo,Cairo,152 El Horreya St,44458,Egypt,2025-02-15,26/09/2025,Regular,244,google_ads,ar,credit_card,no,yes,mobile
+C0457,Khaled,Soliman,khaled.soliman457@example.com,01159623441,male,06-15-1964,Suez,Suez,105 Corniche St,85165,Egypt,2024-12-08,2025-12-31,Premium,819,facebook,ar,fawry,yes,no,desktop
+C0027,Hany,Lotfy,hany.lotfy27@example.com,01124235594,male,1981-01-28,Damietta,Damietta,175 El Horreya St,40898,Egypt,2024-02-23,2024-06-04,Premium,1008,organic,ar,cash_on_delivery,no,yes,desktop
+C0101,Nada,Samir,nada.samir101@example.com,01072929352,female,1998-11-05,Alexandria,Alexandria,148 Mostafa El Nahas St,90176,Egypt,2025-03-11,2025-12-31,Regular,494,google_ads,ar,cash_on_delivery,no,yes,mobile
+C0020,Sameh,Fawzy,sameh.fawzy20@example.com,01594088552,male,,Zagazig,Sharqia,39 Port Said St,14784,Egypt,2023-08-12,2025-06-12,Premium,1784,referral,ar,cash_on_delivery,yes,yes,mobile
+C0226,Walid,Mahmoud,walid.mahmoud226@example.com,01101500594,male,1987-11-04,Giza,Cairo,29 El Haram St,68140,Egypt,2024-03-01,12-31-2025,Regular,238,organic,ar,credit_card,yes,yes,desktop
+C0323,Laila,Farouk,laila.farouk323@example.com,01071139010,female,1965-09-17,Giza,Giza,22 Ramses St,61052,Egypt,2023-03-08,2025-02-12,Regular,454,referral,ar,cash_on_delivery,yes,yes,mobile
+C0265,Manal,Mansour,manal.mansour265@example.com,01235137906,female,,Fayoum,Fayoum,180 El Thawra St,54507,Egypt,2022-05-16,2023-09-01,Regular,218,facebook,ar,cash_on_delivery,no,yes,mobile
+C0277,Sameh,Soliman,sameh.soliman277@example.com,01048268953,male,06-29-1983,Tanta,Gharbia,81 El Gomhoria St,76748,Egypt,2022-09-25,28/11/2022,Premium,998,organic,ar,cash_on_delivery,yes,yes,mobile
+C0009,Ali,Gamal,ali.gamal9@example.com,,male,1978-04-30,Alexandria,Alexandria,89 Corniche St,27571,Egypt,2024-10-02,2025-12-31,Premium,1932,instagram,ar,credit_card,no,yes,tablet
+C0364,Doaa,Badawi,doaa.badawi364@example.com,01173832182,female,20/07/1987,Mansoura,Dakahlia,89 Corniche St,32299,Egypt,2022-06-01,2024-06-08,Regular,359,organic,ar,vodafone_cash,yes,yes,mobile
+C0310,Youssef,Hegazy,youssef.hegazy310@example.com,01037117275,male,1968-07-09,Hurghada,Red Sea,110 El Haram St,51837,Egypt,2023-11-13,2025-12-31,Regular,402,instagram,en,cash_on_delivery,yes,no,desktop
+C0284,Fady,Mahmoud,fady.mahmoud284@example.com,01022241859,male,1997-09-07,Tanta,Gharbia,78 Abbas El Akkad St,62965,Egypt,2024-10-01,12-28-2024,Regular,378,organic,ar,credit_card,yes,yes,mobile
+C0067,Esraa,Salem,esraa.salem67@example.com,01149879681,female,1996-01-11,Suez,Suez,36 Mostafa El Nahas St,21731,Egypt,07-14-2024,2025-12-31,Premium,1553,facebook,ar,fawry,yes,yes,desktop
+C0093,Nada,Fathy,nada.fathy93@example.com,01083295622,female,1983-12-12,Giza,Giza,57 El Nasr St,69437,Egypt,2024-10-24,12-31-2025,Regular,36,google_ads,ar,vodafone_cash,no,yes,desktop
+C0253,Hassan,Said,hassan.said253@example.com,01159925978,male,1986-03-19,Giza,Giza,60 Corniche St,59123,Egypt,2022-11-07,2023-03-27,VIP,3395,facebook,en,vodafone_cash,no,yes,desktop
+C0033,Omar,Farouk,omar.farouk33@example.com,01554290218,male,15/08/2001,Alexandria,Alexandria,146 Port Said St,94995,Egypt,2022-04-26,2023-09-14,Regular,352,organic,ar,credit_card,yes,yes,mobile
+C0136,Walid,Kamel,walid.kamel136@example.com,,male,1961-03-12,Cairo,Cairo,183 El Tahrir St,28171,Egypt,24/05/2024,2024-06-07,Regular,382,organic,ar,paypal,yes,yes,mobile
+C0023,Hassan,Nabil,hassan.nabil23@example.com,01182951378,male,13/06/1969,Cairo,Cairo,66 Port Said St,32223,Egypt,2024-04-19,2025-04-02,Regular,269,organic,ar,cash_on_delivery,yes,no,tablet
+C0063,Adel,Shaker,adel.shaker63@example.com,01133489495,male,1990-01-01,Zagazig,Sharqia,66 El Gomhoria St,87576,Egypt,2022-07-10,2023-06-19,Premium,1732,organic,ar,credit_card,yes,yes,desktop
+C0149,Hana,Younis,hana.younis149@example.com,01056060985,female,02-17-2002,Aswan,Aswan,69 Mostafa El Nahas St,50820,Egypt,17/12/2024,31/12/2025,Regular,146,referral,en,fawry,yes,yes,mobile
+C0216,Tarek,Badawi,tarek.badawi216@example.com,01233688765,,1980-11-11,Cairo,Cairo,83 Port Said St,56234,Egypt,13/05/2023,2024-01-06,Regular,250,organic,en,credit_card,yes,yes,mobile
+C0451,Amira,Said,amira.said451@example.com,01582844571,female,1961-06-01,Mansoura,Dakahlia,12 Abbas El Akkad St,71232,Egypt,2024-12-07,31/12/2025,Regular,165,organic,ar,credit_card,no,no,mobile
+C0464,Hany,Salem,hany.salem464@example.com,01060867824,male,1963-01-03,Cairo,Cairo,1 Mostafa El Nahas St,58530,Egypt,01-18-2024,2024-03-03,Regular,117,organic,ar,vodafone_cash,no,yes,mobile
+C0258,Youssef,Ragab,YOUSSEF.RAGAB258@EXAMPLE.COM,01282579093,male,1988-07-16,Damietta,Damietta,44 El Nasr St,74123,Egypt,2024-04-12,2024-10-04,Regular,66,organic,en,vodafone_cash,yes,yes,mobile
+C0053,Adel,Tawfik,adel.tawfik53@example.com,,male,1969-10-04,Cairo,Cairo,183 El Thawra St,72162,Egypt,2023-04-06,2025-02-10,Regular,49,referral,en,cash_on_delivery,yes,no,desktop
+C0452,Esraa,Ezzat,esraa.ezzat452@example.com,01558520575,female,1982-11-13,Giza,Giza,26 Mostafa El Nahas St,29891,Egypt,2025-02-09,2025-03-30,VIP,8646,organic,en,cash_on_delivery,no,yes,mobile
+C0174,Yasmin,Said,yasmin.said174@example.com,01081368128,female,1968-06-10,Luxor,Luxor,139 Ramses St,88658,Egypt,2024-09-02,2025-07-09,Regular,434,facebook,ar,paypal,yes,yes,mobile
+C0036,Mahmoud,Farouk,mahmoud.farouk36@example.com,01081362960,male,2004-01-14,Cairo,Cairo,,65467,Egypt,2024-12-15,12-31-2025,Premium,953,referral,ar,paypal,no,no,mobile
+C0179,Esraa,Zaki,esraa.zaki179@example.com,01516929330,female,1986-01-30,Cairo,Cairo,48 El Thawra St,16795,Egypt,2024-03-10,2024-09-19,Regular,326,facebook,ar,instapay,no,yes,desktop
+C0168,MOSTAFA,Nasser,mostafa.nasser168@example.com,+201536744288,male,2003-06-11,Hurghada,Red Sea,33 El Horreya St,68802,Egypt,2024-12-12,2025-08-10,Premium,889,facebook,ar,credit_card,yes,no,desktop
+C0227,Hana,Adel,hana.adel227@example.com,01275004900,female,02-19-1966,Giza,Giza,159 El Thawra St,72467,Egypt,24/01/2025,31/12/2025,Regular,49,facebook,ar,credit_card,yes,yes,tablet
+C0121,Ramy,Abdelrahman,ramy.abdelrahman121@example.com,01059294565,male,1998-02-14,Suez,Suez,76 El Haram St,83414,Egypt,2024-09-08,2025-12-31,Regular,308,organic,en,cash_on_delivery,yes,yes,tablet
+C0465,Ahmed,Younis,ahmed.younis465@example.com,01081825568,male,1993-01-09,Damietta,Damietta,79 El Tahrir St,32669,Egypt,2023-08-15,2024-07-03,VIP,8078,google_ads,ar,instapay,yes,yes,mobile
+C0276,Fady,Younis,fady.younis276@example.com,01051906650,male,07-30-1973,Zagazig,Sharqia,38 El Horreya St,24224,Egypt,06-27-2023,2025-10-05,Regular,22,instagram,ar,fawry,yes,yes,mobile
+C0045,Mahmoud,Tawfik,mahmoud.tawfik45@example.com,01260886948,male,1996-03-27,Cairo,Cairo,119 Salah Salem St,85765,Egypt,12-21-2022,2023-06-09,Premium,2116,google_ads,ar,instapay,no,no,mobile
+C0301,  Adel ,Hassan,ADEL.HASSAN301@EXAMPLE.COM,,male,1995-09-05,Port Said,Port Said,103 El Thawra St,28534,Egypt,2022-12-08,2024-07-02,VIP,3432,organic,ar,cash_on_delivery,yes,yes,mobile
+C0325,Manal,Samir,manal.samir325@example.com,01579221742,female,1987-11-10,Zagazig,Sharqia,137 El Haram St,59797,Egypt,2024-08-10,2025-09-04,Regular,249,google_ads,ar,fawry,no,no,desktop
+C0077,Sherif,Lotfy,sherif.lotfy77@example.com,01122079459,male,1972-03-10,Fayoum,Fayoum,171 El Gomhoria St,80767,Egypt,16/08/2023,2023-11-22,Regular,41,google_ads,ar,credit_card,no,yes,mobile
+C0209,Tarek,Shaker,tarek.shaker209@example.com,,male,1992-11-14,Alexandria,Alexandria,,48375,Egypt,2022-10-27,2023-11-09,Premium,1481,organic,ar,credit_card,yes,yes,mobile
+C0369,Ahmed,Abdelrahman,ahmed.abdelrahman369@example.com,01072967073,male,1998-09-18,,Cairo,74 Mostafa El Nahas St,18539,Egypt,2022-07-27,2023-08-12,Regular,460,google_ads,ar,vodafone_cash,no,yes,mobile
+C0395,Yasmin,Morsi,yasmin.morsi395@example.com,,female,26/09/1971,Port Said,Port Said,81 Port Said St,58423,Egypt,27/08/2023,06-25-2024,Regular,241,google_ads,ar,vodafone_cash,yes,yes,mobile
+C0213,Farah,Adel,,01236594256,female,2002-04-19,Ismailia,Ismailia,125 El Nasr St,85756,Egypt,2024-02-11,2024-12-14,Regular,443,facebook,ar,paypal,yes,yes,desktop
+C0268,Sherif,Shaker,sherif.shaker268@example.com,01008735895,male,2004-09-15,Cairo,Cairo,38 El Nasr St,96382,Egypt,2024-07-17,2025-12-31,Regular,4,instagram,ar,paypal,yes,yes,tablet
+C0312,Salma,Sabry,salma.sabry312@example.com,+201102039404,female,1972-11-14,Cairo,Cairo,146 Salah Salem St,89324,Egypt,2022-03-28,24/03/2023,Regular,123,referral,ar,cash_on_delivery,no,yes,tablet
+C0217,Omar,Zaki,omar.zaki217@example.com,01137328538,,1979-07-06,Mansoura,Dakahlia,130 Ramses St,50152,Egypt,07-29-2023,2023-08-02,Premium,2073,google_ads,ar,fawry,yes,no,mobile
+C0479,Salma,Mansour,salma.mansour479@example.com,+201251846637,female,1972-09-22,Mansoura,Dakahlia,126 Salah Salem St,95817,Egypt,2022-04-10,2023-04-13,Regular,461,organic,en,cash_on_delivery,no,yes,desktop
+C0010,Omar,Fathy,omar.fathy10@example.com,01006140014,male,1965-06-27,Cairo,Cairo,,17731,Egypt,2024-03-17,2025-12-31,VIP,9115,referral,ar,cash_on_delivery,no,yes,desktop
+C0445,Mona,Mahmoud,MONA.MAHMOUD445@EXAMPLE.COM,,female,1996-12-30,Alexandria,Alexandria,121 El Haram St,76380,Egypt,2024-02-03,2025-12-31,Regular,17,organic,ar,credit_card,no,no,desktop
+C0466,Amira,Fawzy,amira.fawzy466@example.com,+201231467739,female,1986-09-06,,Alexandria,70 El Horreya St,84464,Egypt,2022-09-07,2024-07-12,Regular,52,referral,ar,credit_card,no,yes,mobile
+C0286,Shaimaa,Fawzy,shaimaa.fawzy286@example.com,01552172526,female,1965-04-15,Giza,Giza,195 Abbas El Akkad St,56596,Egypt,2024-11-27,31/12/2025,Premium,1649,google_ads,ar,vodafone_cash,no,yes,mobile
+C0296,  Mona ,Gamal,mona.gamal296@example.com,01293898813,female,03-17-2001,Giza,Giza,65 El Nasr St,85669,Egypt,10-19-2024,2025-12-31,Regular,94,instagram,ar,instapay,no,yes,mobile
+C0105,Farah,Tawfik,farah.tawfik105@example.com,01532319315,female,1994-02-12,Hurghada,Red Sea,150 El Haram St,71645,Egypt,16/01/2025,2025-12-31,Premium,718,facebook,ar,credit_card,no,yes,desktop
+C0313,Youssef,Kamel,youssef.kamel313@example.com,,male,1968-11-27,Hurghada,Red Sea,101 El Horreya St,60288,Egypt,2023-10-13,12-31-2025,Regular,263,tiktok,ar,cash_on_delivery,no,yes,mobile
+C0478,Ahmed,fawzy,ahmed.fawzy478@example.com,01134039949,male,2000-05-09,Alexandria,Alexandria,83 Mostafa El Nahas St,95502,Egypt,13/08/2022,2023-12-04,Regular,55,facebook,ar,credit_card,no,yes,desktop
+C0278,Farah,Mahmoud,farah.mahmoud278@example.com,01564677275,female,08-19-2000,Cairo,Cairo,91 El Nasr St,85847,Egypt,2022-03-07,2022-10-14,Regular,374,google_ads,ar,paypal,no,yes,desktop
+C0092,Hana,Lotfy,hana.lotfy92@example.com,01596564331,female,1977-01-13,Alexandria,Alexandria,117 El Haram St,66291,Egypt,2023-02-21,2024-02-08,Regular,19,organic,ar,cash_on_delivery,no,yes,mobile
+C0183,Fady,Younis,fady.younis183@example.com,01064963054,male,15/07/1977,Cairo,Cairo,139 Port Said St,94513,Egypt,2024-02-13,2025-12-16,Premium,1774,instagram,ar,fawry,yes,yes,desktop
+C0316,Salma,Nasser,salma.nasser316@example.com,01075758891,female,1964-03-29,Assiut,Assiut,33 Abbas El Akkad St,66116,Egypt,2022-01-01,2024-02-02,VIP,2932,google_ads,ar,credit_card,yes,yes,mobile
+C0341,DINA,Gamal,dina.gamal341@example.com,01118430674,female,1979-09-16,Cairo,Cairo,196 El Thawra St,57974,Egypt,2023-06-25,2024-10-24,Regular,381,referral,ar,cash_on_delivery,no,yes,mobile
+C0173,Mariam,Aziz,mariam.aziz173@example.com,01544703091,female,1998-04-26,Hurghada,Red Sea,67 Salah Salem St,91804,Egypt,06-25-2025,31/12/2025,Regular,105,facebook,ar,fawry,no,yes,tablet
+C0233,Ahmed,Lotfy,ahmed.lotfy233@example.com,01096681771,male,2001-11-30,Cairo,Cairo,,43337,Egypt,2025-04-12,12-31-2025,Premium,1099,instagram,en,credit_card,yes,no,mobile
+C0347,Manal,Farouk,manal.farouk347@example.com,01276908306,female,24/10/1998,Alexandria,Alexandria,6 Port Said St,83976,Egypt,22/02/2023,2024-08-17,Regular,418,tiktok,ar,cash_on_delivery,yes,yes,desktop
+C0037,Reem,Abdelrahman,reem.abdelrahman37@example.com,01227898071,female,1974-09-02,Mansoura,Dakahlia,26 El Gomhoria St,67931,Egypt,2024-01-15,12-31-2025,Regular,40,referral,ar,credit_card,yes,yes,mobile
+C0157,Khaled,Morsi,khaled.morsi157@example.com,01059642019,male,,Zagazig,Sharqia,154 Salah Salem St,40998,Egypt,2023-07-19,2025-06-11,Regular,66,facebook,ar,vodafone_cash,no,no,mobile
+C0003,Salma,Younis,salma.younis3@example.com,01225100016,female,1993-11-21,Fayoum,Fayoum,131 Port Said St,78207,Egypt,05-23-2023,2025-09-05,Premium,1754,google_ads,ar,cash_on_delivery,yes,yes,mobile
+C0243,Omar,Aziz,omar.aziz243@example.com,01519264130,male,01-16-1983,Assiut,Assiut,98 El Haram St,60210,Egypt,2023-08-01,2025-10-16,Regular,213,organic,ar,fawry,no,no,mobile
+C0309,Walid,Ragab,walid.ragab309@example.com,01187723862,male,1995-08-10,Alexandria,Alexandria,25 Corniche St,84195,Egypt,01-28-2023,18/02/2023,Regular,194,facebook,ar,credit_card,no,yes,desktop
+C0290,Sameh,Hassan,sameh.hassan290@example.com,01559433871,male,1997-07-24,Tanta,Gharbia,87 Port Said St,12479,Egypt,2023-06-16,29/11/2023,Premium,1082,referral,en,credit_card,yes,yes,desktop
+C0446,Salma,Mahmoud,salma.mahmoud446@example.com,01510880075,female,1964-10-29,Giza,Giza,188 El Nasr St,58189,Egypt,2025-02-15,31/12/2025,Premium,1210,organic,en,paypal,yes,yes,desktop
+C0049,Rania,Zaki,rania.zaki49@example.com,01000831813,female,1981-02-26,Port Said,Port Said,82 El Nasr St,38971,Egypt,2024-08-16,2025-01-15,Regular,262,organic,ar,cash_on_delivery,yes,yes,desktop
+C0415,Ahmed,Fawzy,,01038512642,male,1978-04-28,Hurghada,Red Sea,4 El Gomhoria St,17645,Egypt,2023-04-20,2024-10-08,Premium,1122,google_ads,ar,paypal,no,yes,mobile
+C0422,Rania,Fawzy,,01146617387,female,1994-09-07,Zagazig,Sharqia,137 Abbas El Akkad St,11299,Egypt,2024-08-25,2025-12-31,Regular,436,google_ads,en,credit_card,yes,yes,desktop
+C0142,Ali,Lotfy,ali.lotfy142@example.com,01074339402,male,1982-05-04,Ismailia,Ismailia,18 El Tahrir St,72633,Egypt,2025-01-21,31/12/2025,Premium,531,organic,en,fawry,no,yes,tablet
+C0224,Ali,Mahmoud,ali.mahmoud224@example.com,01170035442,,12-14-1976,Damietta,Damietta,16 El Horreya St,12759,Egypt,24/06/2023,05-22-2025,Regular,25,organic,ar,credit_card,yes,no,desktop
+C0353,Amr,Younis,amr.younis353@example.com,01095412689,male,02-17-1965,Zagazig,Sharqia,184 Ramses St,55040,Egypt,2024-06-30,2024-10-03,Premium,743,instagram,ar,instapay,no,yes,mobile
+C0184,Rania,Younis,,01505220320,female,1996-06-28,Alexandria,Alexandria,9 Abbas El Akkad St,39953,Egypt,2024-04-02,05-24-2024,Premium,2286,google_ads,en,cash_on_delivery,no,yes,desktop
+C0332,Adel,Fathy,adel.fathy332@example.com,01248813890,male,1995-10-23,Mansoura,Dakahlia,94 El Horreya St,63512,Egypt,2025-01-03,12-31-2025,Regular,53,tiktok,ar,vodafone_cash,no,yes,mobile
+C0489,Mariam,Fathy,mariam.fathy489@example.com,01081243160,female,26/08/2000,Giza,Giza,92 Corniche St,98083,Egypt,2023-11-02,2024-12-04,Regular,465,organic,ar,credit_card,no,yes,mobile
+C0468,Heba,Ezzat,heba.ezzat468@example.com,01090456653,female,1970-04-04,Cairo,Cairo,73 Mostafa El Nahas St,40288,Egypt,05-17-2024,2025-01-03,VIP,7046,instagram,ar,credit_card,no,yes,mobile
+C0161,Manal,Nabil,manal.nabil161@example.com,01051864575,female,1979-07-25,Giza,Giza,117 El Gomhoria St,45125,Egypt,29/10/2024,2025-02-12,Regular,416,instagram,ar,cash_on_delivery,yes,yes,mobile
+C0337,Amira,Tawfik,amira.tawfik337@example.com,01242198421,female,2003-06-10,Port Said,Port Said,91 Corniche St,81627,Egypt,2023-08-04,16/11/2024,Regular,68,facebook,ar,paypal,yes,yes,mobile
+C0401,Manal,Hassan,manal.hassan401@example.com,01202370831,female,1982-11-01,Alexandria,Alexandria,13 Corniche St,91757,Egypt,2022-01-09,2024-01-11,Regular,172,organic,ar,cash_on_delivery,yes,yes,mobile
+C0220,  Esraa ,Fawzy,esraa.fawzy220@example.com,01505845759,female,1967-05-09,Damietta,Damietta,163 El Horreya St,32720,Egypt,2022-09-03,2023-09-27,Regular,75,facebook,ar,credit_card,yes,yes,mobile
+C0100,Khaled,Aziz,khaled.aziz100@example.com,01023232248,male,1977-07-05,Tanta,Gharbia,19 El Gomhoria St,45652,Egypt,2022-11-11,14/07/2023,Premium,1087,organic,ar,credit_card,no,no,mobile
+C0381,Ahmed,Said,ahmed.said381@example.com,01106236004,male,1961-10-30,Alexandria,Alexandria,15 El Haram St,30539,Egypt,18/08/2022,2024-09-04,Regular,190,instagram,ar,cash_on_delivery,yes,yes,desktop
+C0236,Yasmin,Kamel,yasmin.kamel236@example.com,01220479568,female,13/04/1966,Luxor,Luxor,157 Mostafa El Nahas St,74398,Egypt,2024-10-05,2025-12-31,VIP,6677,organic,en,fawry,yes,yes,mobile
+C0459,Nada,Hegazy,nada.hegazy459@example.com,01144308904,female,25/01/1983,Alexandria,Alexandria,132 El Haram St,11200,Egypt,2023-08-29,2025-09-24,Regular,459,google_ads,ar,credit_card,yes,yes,mobile
+C0493,Mariam,nabil,mariam.nabil493@example.com,01132014135,female,1968-09-08,Ismailia,Ismailia,183 El Nasr St,78823,Egypt,03-31-2025,31/12/2025,Regular,495,referral,en,fawry,yes,yes,mobile
+C0118,Khaled,Fathy,khaled.fathy118@example.com,01089541655,male,1962-05-14,Giza,Giza,37 El Horreya St,15629,Egypt,2023-11-23,06-23-2025,Regular,299,organic,en,fawry,no,yes,desktop
+C0342,Amr,Aziz,amr.aziz342@example.com,01583525145,male,09-19-1991,Ismailia,Ismailia,77 Port Said St,51917,Egypt,19/05/2023,2024-02-18,Premium,1728,referral,en,cash_on_delivery,yes,yes,mobile
+C0002,Mariam,Aziz,mariam.aziz2@example.com,+201560280183,female,1964-06-28,Assiut,Assiut,96 Salah Salem St,13311,Egypt,03-21-2022,2023-11-15,Regular,266,organic,ar,vodafone_cash,no,no,desktop
+C0114,Sameh,Ragab,,01245965001,male,18/11/1986,Hurghada,Red Sea,199 El Haram St,73473,Egypt,2025-03-07,31/12/2025,Regular,260,tiktok,ar,cash_on_delivery,yes,yes,mobile
+C0311,Salma,Ibrahim,salma.ibrahim311@example.com,01195882971,female,1983-02-09,Cairo,Cairo,79 El Thawra St,34103,Egypt,2022-12-25,03-31-2024,VIP,7501,organic,ar,cash_on_delivery,yes,no,desktop
+C0175,Rania,Samir,rania.samir175@example.com,01132708882,female,2001-11-24,Tanta,Gharbia,144 El Nasr St,89799,Egypt,2022-10-25,2025-04-07,Regular,416,facebook,ar,cash_on_delivery,yes,yes,mobile
+C0254,Sherif,Younis,sherif.younis254@example.com,+201242589675,male,28/04/1989,Alexandria,Alexandria,51 El Horreya St,64664,Egypt,2023-10-01,2024-08-30,Regular,436,facebook,en,paypal,no,yes,desktop
+C0486,Karim,Aziz,karim.aziz486@example.com,,male,1989-03-02,Fayoum,Fayoum,48 Abbas El Akkad St,96703,Egypt,2023-04-06,30/04/2023,Premium,849,referral,ar,fawry,yes,yes,desktop
+C0456,Nour,Samir,nour.samir456@example.com,01032432495,female,2004-10-06,Assiut,Assiut,90 El Haram St,41045,Egypt,2023-08-31,17/10/2025,Regular,96,instagram,ar,cash_on_delivery,no,yes,mobile
+C0441,Amira,Kamel,amira.kamel441@example.com,01522650297,female,1992-03-06,Giza,Giza,74 El Horreya St,36754,Egypt,2023-04-08,2025-08-08,Regular,363,facebook,ar,vodafone_cash,yes,yes,mobile
+C0185,Fady,Nabil,fady.nabil185@example.com,01042140949,male,1982-09-27,Tanta,Gharbia,123 El Haram St,65134,Egypt,2024-03-19,2025-10-06,Premium,2060,organic,ar,credit_card,yes,yes,mobile
+C0166,Hana,Kamel,hana.kamel166@example.com,01215048823,female,02-21-1984,Luxor,Luxor,50 El Haram St,39957,Egypt,2025-03-24,2025-12-31,Regular,413,google_ads,ar,cash_on_delivery,yes,yes,desktop
+C0448,Amira,Farouk,amira.farouk448@example.com,01258971221,female,1982-05-24,Zagazig,Sharqia,42 Mostafa El Nahas St,99585,Egypt,2024-04-04,2025-08-24,Regular,259,facebook,ar,cash_on_delivery,yes,yes,desktop
+C0373,Hany,Mahmoud,hany.mahmoud373@example.com,01531265202,male,,Hurghada,Red Sea,101 Abbas El Akkad St,11862,Egypt,19/03/2022,12-21-2022,Regular,29,tiktok,ar,cash_on_delivery,yes,yes,mobile
+C0275,Hany,Nasser,hany.nasser275@example.com,01297487548,male,1984-07-12,Cairo,Cairo,40 El Tahrir St,53084,Egypt,2022-08-15,2023-03-21,Regular,134,organic,ar,fawry,no,yes,desktop
+C0193,Laila,Lotfy,LAILA.LOTFY193@EXAMPLE.COM,01190378291,female,2000-12-14,Giza,Giza,139 El Horreya St,73371,Egypt,2023-01-01,26/08/2024,Regular,495,organic,en,cash_on_delivery,yes,yes,mobile
+C0001,Omar,Mahmoud,omar.mahmoud1@example.com,01219554294,male,1991-06-22,Port Said,Port Said,19 Mostafa El Nahas St,30782,Egypt,2025-01-25,2025-12-31,Regular,346,facebook,en,fawry,yes,yes,mobile
+C0055,Fady,Hegazy,fady.hegazy55@example.com,01506334379,male,2004-03-08,Cairo,Cairo,185 El Tahrir St,70099,Egypt,2024-06-30,31/12/2025,Regular,354,organic,ar,credit_card,no,no,desktop
+C0376,Omar,Zaki,omar.zaki376@example.com,01591250314,male,17/03/1983,Assiut,Assiut,41 Salah Salem St,45439,Egypt,2025-06-17,12-31-2025,Regular,332,organic,ar,credit_card,yes,yes,mobile
+C0029,SARA,Lotfy,sara.lotfy29@example.com,01225851363,female,1963-11-20,Suez,Suez,167 Corniche St,83966,Egypt,2023-11-02,2024-05-22,Regular,221,referral,ar,paypal,yes,no,desktop
+C0207,Mariam,Hassan,mariam.hassan207@example.com,01200844645,female,1991-10-10,Ismailia,Ismailia,125 El Gomhoria St,96498,Egypt,2022-06-21,2024-12-06,Regular,235,facebook,ar,cash_on_delivery,yes,yes,mobile
+C0384,Karim,farouk,karim.farouk384@example.com,01099253998,male,03-18-1962,,Alexandria,162 El Tahrir St,63488,Egypt,2023-05-17,15/08/2025,VIP,4168,instagram,en,credit_card,no,yes,mobile
+C0406,Mona,Adel,mona.adel406@example.com,01534525625,female,1998-11-19,Aswan,Aswan,149 El Nasr St,51216,Egypt,11-23-2024,2025-10-05,Premium,1275,instagram,en,credit_card,yes,yes,mobile
+C0050,Farah,Kamel,farah.kamel50@example.com,01106672398,female,1965-10-05,Alexandria,Alexandria,76 El Haram St,30109,Egypt,22/04/2024,2025-12-31,Regular,434,google_ads,ar,cash_on_delivery,yes,yes,desktop
+C0351,Sara,Hegazy,sara.hegazy351@example.com,01128584161,female,1968-10-08,Cairo,Cairo,27 Port Said St,52940,Egypt,2023-11-19,2024-04-10,Premium,953,instagram,en,credit_card,yes,no,mobile
+C0021,Mona,Mansour,mona.mansour21@example.com,01109426002,female,1979-12-01,Zagazig,Sharqia,198 El Gomhoria St,71333,Egypt,2023-01-22,2023-12-02,Regular,495,tiktok,en,instapay,yes,yes,mobile
+C0294,Sherif,Tawfik,sherif.tawfik294@example.com,01256223523,male,1984-01-26,Cairo,Cairo,63 Ramses St,20494,Egypt,2024-08-13,2025-04-30,VIP,9808,tiktok,ar,credit_card,yes,yes,desktop
+C0177,Yasmin,fawzy,yasmin.fawzy177@example.com,01210052919,female,2003-04-19,Fayoum,Fayoum,54 Ramses St,89607,Egypt,2022-05-15,2023-11-19,Regular,277,instagram,ar,credit_card,yes,yes,desktop
+C0336,Hana,Badawi,hana.badawi336@example.com,01082849702,female,15/06/1984,Mansoura,Dakahlia,192 Mostafa El Nahas St,79945,Egypt,19/11/2023,2024-06-10,Regular,263,facebook,ar,vodafone_cash,yes,yes,mobile
+C0380,Tarek,Samir,tarek.samir380@example.com,01156057257,male,,Mansoura,Dakahlia,31 Mostafa El Nahas St,85241,Egypt,2024-04-13,2025-04-03,Regular,378,facebook,ar,cash_on_delivery,no,yes,mobile
+C0034,Nour,Gamal,nour.gamal34@example.com,01549655256,female,1967-08-31,Tanta,Gharbia,66 Salah Salem St,42256,Egypt,2024-05-15,2024-08-22,Regular,375,organic,ar,credit_card,yes,yes,tablet
+C0172,Omar,Samir,omar.samir172@example.com,,male,1998-07-03,Mansoura,Dakahlia,155 El Thawra St,18675,Egypt,2024-08-08,2025-12-31,Regular,344,facebook,ar,cash_on_delivery,yes,yes,mobile
+C0441,Amira,Kamel,amira.kamel441@example.com,04551895340,female,1992-03-06,Assiut,Giza,74 El Horreya St,36754,Egypt,2023-04-08,2025-08-08,Regular,363,facebook,ar,vodafone_cash,yes,yes,mobile
+C0008,Rania,Fathy,rania.fathy8@example.com,01213916640,female,1987-11-18,Zagazig,Sharqia,161 Port Said St,77758,Egypt,2022-07-14,2023-07-31,VIP,3105,referral,ar,credit_card,no,yes,mobile
+C0319,Shaimaa,aziz,shaimaa.aziz319@example.com,01197984705,female,26/09/1965,Tanta,Gharbia,100 Abbas El Akkad St,79016,Egypt,21/12/2024,2025-08-08,Regular,267,facebook,ar,cash_on_delivery,no,yes,desktop
+C0032,Karim,Farouk,karim.farouk32@example.com,01235746069,male,1996-04-11,Luxor,Luxor,10 El Thawra St,47195,Egypt,08-15-2022,2023-04-17,Premium,2173,facebook,en,credit_card,yes,yes,mobile
+C0153,ESRAA,Salem,esraa.salem153@example.com,01267400480,female,2004-06-23,Aswan,Aswan,184 El Tahrir St,52624,Egypt,2024-12-29,2025-06-24,Premium,1023,facebook,ar,instapay,yes,yes,tablet
+C0107,Farah,Ezzat,farah.ezzat107@example.com,01097783395,female,17/12/1983,Assiut,Assiut,106 Port Said St,76233,Egypt,2024-09-04,2025-12-31,Regular,120,tiktok,en,paypal,no,yes,mobile
+C0414,Khaled,Hegazy,khaled.hegazy414@example.com,+201081881795,,1970-03-02,Hurghada,Red Sea,36 Mostafa El Nahas St,59144,Egypt,2024-02-07,2024-05-01,Regular,303,referral,ar,cash_on_delivery,no,yes,mobile
+C0317,Aya,Ibrahim,aya.ibrahim317@example.com,01551236482,female,1990-04-29,Assiut,Assiut,151 El Tahrir St,62207,Egypt,21/04/2022,2023-11-10,Regular,436,google_ads,ar,vodafone_cash,no,no,desktop
+C0259,Hassan,Mahmoud,hassan.mahmoud259@example.com,01216710891,male,1976-03-10,Cairo,Cairo,117 Port Said St,98446,Egypt,2022-01-02,2023-05-24,Regular,225,facebook,ar,fawry,yes,yes,mobile
+C0475,Dina,Farouk,,01008745872,female,1960-10-11,Giza,Giza,164 El Thawra St,46318,Egypt,2022-05-14,2023-02-06,Premium,614,organic,ar,cash_on_delivery,no,yes,mobile
+C0338,Walid,Nabil,walid.nabil338@example.com,01093034639,male,2000-06-13,Hurghada,Red Sea,30 Port Said St,88191,Egypt,2024-11-11,12-26-2024,Regular,33,facebook,ar,cash_on_delivery,no,yes,desktop
+C0480,Youssef,Helmy,youssef.helmy480@example.com,01153272183,male,1981-05-26,Cairo,Cairo,149 Corniche St,53493,Egypt,21/06/2022,2024-05-22,Regular,304,facebook,ar,vodafone_cash,yes,yes,mobile
+C0399,Amr,Said,amr.said399@example.com,01262642303,,1995-11-02,Cairo,Cairo,133 Port Said St,79416,Egypt,2022-11-18,2022-11-25,Premium,2371,google_ads,ar,instapay,no,no,mobile
+C0424,Heba,Farouk,heba.farouk424@example.com,01225699558,female,27/04/1984,,Dakahlia,23 Ramses St,24003,Egypt,11-20-2024,30/10/2025,Regular,339,instagram,ar,cash_on_delivery,no,no,mobile
+C0481,Amr,Fawzy,amr.fawzy481@example.com,01267867890,male,1992-04-09,Hurghada,Red Sea,100 Salah Salem St,68152,Egypt,2024-04-11,2025-12-31,Regular,450,instagram,en,cash_on_delivery,yes,yes,mobile
+C0423,Mariam,Abdelrahman,mariam.abdelrahman423@example.com,01096513830,female,1965-07-25,Tanta,Gharbia,126 Mostafa El Nahas St,17176,Egypt,05-13-2022,2023-11-04,Regular,277,google_ads,ar,cash_on_delivery,no,yes,mobile
+C0120,Youssef,Farouk,YOUSSEF.FAROUK120@EXAMPLE.COM,01189625717,male,2002-07-19,Cairo,Cairo,57 El Tahrir St,77944,Egypt,2024-06-13,2025-12-31,Premium,561,organic,ar,paypal,no,yes,desktop
+C0257,Rania,morsi,rania.morsi257@example.com,01202805498,female,15/10/1999,Giza,Giza,33 El Nasr St,11880,Egypt,10-13-2024,2025-03-17,Regular,287,google_ads,en,cash_on_delivery,yes,yes,mobile
+C0250,MOHAMED,Farouk,mohamed.farouk250@example.com,,male,2003-11-06,Zagazig,Sharqia,130 El Nasr St,24905,Egypt,2023-06-25,2024-06-14,Regular,182,facebook,ar,paypal,no,yes,mobile
