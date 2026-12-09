@@ -30,7 +30,14 @@ docker compose up -d
 
 4. Open http://localhost:8080 (user `airflow`, password `airflow`), enable `ecommerce_project_pipeline`, and trigger it.
 5. Each successful run adds a folder under `output/pipeline`.
+## Notes on `load_data`
 
+`load_data` loads the star schema into SQL Server, so it needs a reachable database:
+
+1. Create the database `ecommerce_dw` and run `sql/schema.sql`, then `sql/analytics.sql`.
+2. Put your connection string in `.env` as `WAREHOUSE_URL` (see `.env.example`).
+
+Without a database, `extract_data` and `transform_data` still run, and `load_data` fails with a clear error. All loaders are idempotent: re-running the DAG skips rows that are already loaded.
 ## Tests
 
 ```bash
